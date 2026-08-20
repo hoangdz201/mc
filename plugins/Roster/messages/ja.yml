@@ -1,0 +1,25 @@
+# Common messages
+no-permission: "{primary}[{plugin}] {error}権限がありません。"
+reload-success: "{prefix}設定を再読み込みしました。"
+reload-failed: "{primary}[{plugin}] {error}設定の再読み込みに失敗しました。{text}コンソールを確認してください。"
+player-not-found: "{primary}[{plugin}] {error}プレイヤーが見つかりません。"
+invalid-usage: "{primary}[{plugin}] {error}使い方が正しくありません。{text}{highlight}{usage}{text} を試してください。"
+unknown-command: "{primary}[{plugin}] {error}不明なコマンドです。{text}{highlight}/{command} help{text} を使用してください。"
+command-player-only: "{primary}[{plugin}] {error}このコマンドはプレイヤーのみ使用できます。"
+command-console-only: "{primary}[{plugin}] {error}このコマンドはコンソールのみ使用できます。"
+feature-disabled: "{primary}[{plugin}] {warning}この機能は無効です。"
+
+# Help messages
+help-header: "{prefix}コマンド:"
+help-help: "<click:suggest_command:'/roster help'>{text}/roster help</click> {highlight}- {text}このヘルプを表示します。"
+help-reload: "<click:suggest_command:'/roster reload'>{text}/roster reload</click> {highlight}- {text}設定を再読み込みします。"
+help-status: "<click:suggest_command:'/roster status'>{text}/roster status</click> {highlight}- {text}プラグイン状態を表示します。"
+help-version: "<click:suggest_command:'/roster version'>{text}/roster version</click> {highlight}- {text}プラグインのバージョンを表示します。"
+help-debug: "<click:suggest_command:'/roster debug '>{text}/roster debug <player></click> {highlight}- {text}プレイヤーのデバッグ情報を表示します。"
+
+# Status
+status-header: "{prefix}状態:"
+status-line: "{text}{key}: {highlight}{value}"
+
+# Version
+version-line: "{prefix}バージョン: {highlight}{version}"

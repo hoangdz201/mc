@@ -1,0 +1,5 @@
+# Roster F3 Server Brand Configuration
+config-version: 1
+
+enabled: false
+brand: <#A9B8E8>Roster Server</#A9B8E8>

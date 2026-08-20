@@ -1,0 +1,23 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:brown_mushroom": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 22227,
+      "minecraft:walk_one_cm": 3861,
+      "minecraft:leave_game": 5,
+      "minecraft:walk_under_water_one_cm": 1130,
+      "minecraft:play_time": 22227,
+      "minecraft:jump": 25,
+      "minecraft:time_since_death": 22227,
+      "minecraft:sprint_one_cm": 1619,
+      "minecraft:total_world_time": 22227,
+      "minecraft:fly_one_cm": 177912,
+      "minecraft:walk_on_water_one_cm": 395,
+      "minecraft:crouch_one_cm": 41,
+      "minecraft:sneak_time": 441
+    }
+  },
+  "DataVersion": 4903
+}

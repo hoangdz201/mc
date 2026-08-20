@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 116.98.245.104
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1787203742190
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1787203825698
+  login: 1787202336480
+money: '0'
+last-account-name: lauracafe
+lastlocation:
+  world: ce8516ed-430f-4e95-89d3-6ea0be770ca6
+  world-name: sinhton
+  x: 197.95320782289804
+  y: 72.0
+  z: -20.41275680153074
+  yaw: -24.693267822265625
+  pitch: 25.034969329833984
+logoutlocation:
+  world: ce8516ed-430f-4e95-89d3-6ea0be770ca6
+  world-name: sinhton
+  x: -351.75659812484366
+  y: 73.0
+  z: 1302.6825786302702
+  yaw: 118.45208740234375
+  pitch: 37.27820587158203

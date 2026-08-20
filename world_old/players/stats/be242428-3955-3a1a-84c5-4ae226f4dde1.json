@@ -1,0 +1,93 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:dirt": 7,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:stick": 1,
+      "minecraft:cobblestone": 101,
+      "minecraft:flint": 1,
+      "minecraft:gravel": 4,
+      "minecraft:crafting_table": 4,
+      "minecraft:oak_sapling": 1,
+      "minecraft:cobbled_deepslate": 215,
+      "minecraft:andesite": 29,
+      "minecraft:raw_iron": 11,
+      "minecraft:tuff": 7,
+      "minecraft:coal": 27,
+      "minecraft:oak_log": 5,
+      "minecraft:furnace": 1,
+      "minecraft:diamond": 31,
+      "minecraft:granite": 25,
+      "minecraft:lapis_lazuli": 14
+    },
+    "minecraft:mined": {
+      "minecraft:granite": 25,
+      "minecraft:dirt": 2,
+      "minecraft:andesite": 29,
+      "minecraft:coal_ore": 14,
+      "minecraft:grass_block": 5,
+      "minecraft:gravel": 6,
+      "minecraft:short_grass": 4,
+      "minecraft:tuff": 8,
+      "minecraft:diamond_ore": 1,
+      "minecraft:deepslate": 216,
+      "minecraft:oak_leaves": 1,
+      "minecraft:furnace": 1,
+      "minecraft:deepslate_lapis_ore": 3,
+      "minecraft:deepslate_diamond_ore": 30,
+      "minecraft:crafting_table": 4,
+      "minecraft:oak_log": 5,
+      "minecraft:iron_ore": 8,
+      "minecraft:stone": 99
+    },
+    "minecraft:dropped": {
+      "minecraft:wooden_pickaxe": 1
+    },
+    "minecraft:crafted": {
+      "minecraft:furnace": 1,
+      "minecraft:stick": 12,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:iron_ingot": 5,
+      "minecraft:oak_planks": 20,
+      "minecraft:diamond_pickaxe": 1,
+      "minecraft:stone_pickaxe": 1,
+      "minecraft:iron_pickaxe": 1,
+      "minecraft:air": 0,
+      "minecraft:crafting_table": 1
+    },
+    "minecraft:broken": {
+      "minecraft:iron_pickaxe": 1,
+      "minecraft:stone_pickaxe": 1
+    },
+    "minecraft:used": {
+      "minecraft:diamond_pickaxe": 34,
+      "minecraft:crafting_table": 4,
+      "minecraft:wooden_pickaxe": 24,
+      "minecraft:iron_pickaxe": 250,
+      "minecraft:oak_planks": 2,
+      "minecraft:furnace": 1,
+      "minecraft:gravel": 4,
+      "minecraft:stone_pickaxe": 130,
+      "minecraft:dirt": 7
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 7,
+      "minecraft:time_since_rest": 10317,
+      "minecraft:leave_game": 6,
+      "minecraft:walk_under_water_one_cm": 2539,
+      "minecraft:damage_taken": 249,
+      "minecraft:play_time": 35557,
+      "minecraft:damage_dealt": 50,
+      "minecraft:jump": 127,
+      "minecraft:time_since_death": 10297,
+      "minecraft:drop": 1,
+      "minecraft:interact_with_furnace": 5,
+      "minecraft:total_world_time": 35557,
+      "minecraft:fly_one_cm": 114835,
+      "minecraft:walk_on_water_one_cm": 4132,
+      "minecraft:sneak_time": 10104,
+      "minecraft:deaths": 1
+    }
+  },
+  "DataVersion": 4903
+}

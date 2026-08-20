@@ -1,0 +1,25 @@
+# Common messages
+no-permission: "{primary}[{plugin}] {error}Vous n'avez pas la permission."
+reload-success: "{prefix}Configuration rechargee."
+reload-failed: "{primary}[{plugin}] {error}Impossible de recharger la configuration. {text}Consultez la console."
+player-not-found: "{primary}[{plugin}] {error}Joueur introuvable."
+invalid-usage: "{primary}[{plugin}] {error}Utilisation invalide. {text}Essayez {highlight}{usage}{text}."
+unknown-command: "{primary}[{plugin}] {error}Commande inconnue. {text}Utilisez {highlight}/{command} help{text}."
+command-player-only: "{primary}[{plugin}] {error}Seuls les joueurs peuvent utiliser cette commande."
+command-console-only: "{primary}[{plugin}] {error}Seule la console peut utiliser cette commande."
+feature-disabled: "{primary}[{plugin}] {warning}Cette fonctionnalite est desactivee."
+
+# Help messages
+help-header: "{prefix}Commandes:"
+help-help: "<click:suggest_command:'/roster help'>{text}/roster help</click> {highlight}- {text}Affiche cette aide."
+help-reload: "<click:suggest_command:'/roster reload'>{text}/roster reload</click> {highlight}- {text}Recharge la configuration."
+help-status: "<click:suggest_command:'/roster status'>{text}/roster status</click> {highlight}- {text}Affiche l'etat du plugin."
+help-version: "<click:suggest_command:'/roster version'>{text}/roster version</click> {highlight}- {text}Affiche la version du plugin."
+help-debug: "<click:suggest_command:'/roster debug '>{text}/roster debug <player></click> {highlight}- {text}Affiche les informations de debug du joueur."
+
+# Status
+status-header: "{prefix}Etat:"
+status-line: "{text}{key}: {highlight}{value}"
+
+# Version
+version-line: "{prefix}Version: {highlight}{version}"

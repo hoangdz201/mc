@@ -1,0 +1,1217 @@
+[03:34:12] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.2+10-LTS; Microsoft Microsoft-13053558) on Linux 6.8.0-1052-azure (amd64)
+[03:34:12] [ServerMain/INFO]: [bootstrap] Loading Paper 26.2-112-main@c9e894d (2026-08-11T05:18:39Z) for Minecraft 26.2
+[03:34:12] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[03:34:13] [ServerMain/INFO]: [PluginInitializerManager] Initialized 9 plugins
+[03:34:13] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (1):
+ - Roster (1.0)
+[03:34:13] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (8):
+ - Chunky (1.5.3), Essentials (2.22.1-dev+17-382de4f), GriefPrevention (16.18.7), LuckPerms (5.5.77), PlaceholderAPI (2.12.3), ViaBackwards (5.11.0), ViaVersion (5.11.0), playit-gg (0.2.0)
+[03:34:17] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[03:34:18] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[03:34:18] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 878.2ms
+[03:34:20] [ServerMain/INFO]: Loaded 1585 recipes
+[03:34:21] [ServerMain/INFO]: Loaded 1688 advancements
+[03:34:21] [Server thread/INFO]: Starting minecraft server version 26.2
+[03:34:21] [Server thread/INFO]: Loading properties
+[03:34:21] [Server thread/INFO]: This server is running Paper version 26.2-112-main@c9e894d (2026-08-11T05:18:39Z) (Implementing API version 26.2.build.112-stable)
+[03:34:21] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[03:34:21] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[03:34:21] [Server thread/INFO]: Using 4 threads for Netty based IO
+[03:34:21] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[03:34:21] [Server thread/INFO]: Default game type: SURVIVAL
+[03:34:21] [Server thread/INFO]: Generating keypair
+[03:34:21] [Server thread/INFO]: Starting Minecraft server on *:25565
+[03:34:22] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[03:34:22] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[03:34:22] [Server thread/INFO]: [ViaVersion] Loading server plugin ViaVersion v5.11.0
+[03:34:22] [Server thread/INFO]: [ViaVersion] ViaVersion 5.11.0 is now loaded. Registering protocol transformers and injecting...
+[03:34:23] [Server thread/INFO]: [ViaBackwards] Loading translations...
+[03:34:23] [Server thread/INFO]: [ViaBackwards] Registering protocols...
+[03:34:23] [Server thread/INFO]: [PlaceholderAPI] Loading server plugin PlaceholderAPI v2.12.3
+[03:34:24] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.77
+[03:34:25] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[03:34:25] [Server thread/INFO]: [ViaBackwards] Loading server plugin ViaBackwards v5.11.0
+[03:34:25] [Server thread/INFO]: [playit-gg] Loading server plugin playit-gg v0.2.0
+[03:34:25] [Server thread/INFO]: [Roster] Loading server plugin Roster v1.0
+[03:34:25] [Server thread/INFO]: [Essentials] Loading server plugin Essentials v2.22.1-dev+17-382de4f
+[03:34:25] [Server thread/INFO]: [Chunky] Loading server plugin Chunky v1.5.3
+[03:34:25] [Server thread/INFO]: [GriefPrevention] Loading server plugin GriefPrevention v16.18.7
+[03:34:25] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.77
+[03:34:25] [Server thread/INFO]:         __    
+[03:34:25] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.77
+[03:34:25] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
+[03:34:25] [Server thread/INFO]: 
+[03:34:25] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
+[03:34:25] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[03:34:25] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[03:34:26] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 1022ms)
+[03:34:26] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[03:34:26] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[03:34:26] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[03:34:26] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[03:34:26] [Server thread/INFO]: Preparing level "sinhton"
+[03:34:26] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:overworld'...
+[03:34:26] [Server thread/INFO]: Preparing spawn area: 100%
+[03:34:26] [Server thread/INFO]: Prepared spawn area in 7 ms
+[03:34:26] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[03:34:26] [Server thread/INFO]: Prepared spawn area in 4 ms
+[03:34:26] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[03:34:26] [Server thread/INFO]: Prepared spawn area in 1 ms
+[03:34:26] [Server thread/INFO]: Done preparing level "sinhton" (0.821s)
+[03:34:26] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v5.11.0
+[03:34:27] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 26.2 (776)
+[03:34:27] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.12.3
+[03:34:27] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[03:34:27] [Server thread/INFO]: [ViaBackwards] Enabling ViaBackwards v5.11.0
+[03:34:27] [Server thread/INFO]: [playit-gg] Enabling playit-gg v0.2.0
+[03:34:28] [Thread-5/INFO]: [gg.playit.minecraft.PlayitKeysSetup] secret key found, checking
+[03:34:28] [Thread-5/INFO]: [gg.playit.minecraft.PlayitKeysSetup] check secret
+[03:34:28] [Server thread/INFO]: [Roster] Enabling Roster v1.0
+[03:34:28] [Server thread/INFO]: [Roster] Roster is initializing...
+[03:34:28] [Server thread/INFO]: [Roster] Hooked into LuckPerms for primary group resolution.
+[03:34:28] [Server thread/INFO]: [Roster] F3 Server Branding module is disabled.
+[03:34:28] [Server thread/INFO]: [Roster] Roster enabled successfully.
+[03:34:28] [Server thread/INFO]: [Essentials] Enabling Essentials v2.22.1-dev+17-382de4f
+[03:34:28] [Server thread/INFO]: [Essentials] Attempting to convert old kits in config.yml to new kits.yml
+[03:34:28] [Server thread/INFO]: [Essentials] No kits found to migrate.
+[03:34:28] [Server thread/INFO]: [Essentials] Selected 1.11+ Item Unbreakable Provider as the provider for ItemUnbreakableProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected Legacy Biome Name Provider as the provider for BiomeNameProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected Paper 1.13+ Tile Entity Provider as the provider for TileEntityProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected 1.13+ Spawn Egg Provider as the provider for SpawnEggProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected 1.20.6+ Potion Meta Provider as the provider for PotionMetaProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected Paper Serialization Provider as the provider for SerializationProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected 1.20.4+ Damage Event Provider as the provider for DamageEventProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected 1.8.3+ Spawner Item Provider as the provider for SpawnerItemProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected 1.14+ Sign Data Provider as the provider for SignDataProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected Reflection Online Mode Provider as the provider for OnlineModeProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected Paper Known Commands Provider as the provider for KnownCommandsProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected Modern (Registry-based) PatternType Provider as the provider for PatternTypeProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected 1.21.4+ Sync Commands Provider as the provider for SyncCommandsProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected 1.17.1+ World Info Provider as the provider for WorldInfoProvider
+[03:34:28] [Server thread/INFO]: [Essentials] No provider found for BiomeKeyProvider, but it is nullable
+[03:34:28] [Server thread/INFO]: [Essentials] Selected 1.14.4+ Persistent Data Container Provider as the provider for PersistentDataProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected 1.21+ InventoryView Interface ABI Provider as the provider for InventoryViewProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected Paper Tick Count Provider as the provider for TickCountProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected Paper Container Provider as the provider for ContainerProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected Reflection Formatted Command Alias Provider as the provider for FormattedCommandAliasProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected Paper Server State Provider as the provider for ServerStateProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected Paper Material Tag Provider as the provider for MaterialTagProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected 1.20.5+ Banner Data Provider as the provider for BannerDataProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected 1.12+ Spawner Block Provider as the provider for SpawnerBlockProvider
+[03:34:28] [Server thread/INFO]: [Essentials] Selected 1.12.2+ Player Locale Provider as the provider for PlayerLocaleProvider
+[03:34:28] [Thread-5/INFO]: [gg.playit.minecraft.PlayitKeysSetup] secret verified, ready to connect
+[03:34:28] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] keys setup complete, ready to connect
+[03:34:29] [Server thread/INFO]: [Essentials] Loaded 46861 items from items.json.
+[03:34:29] [Server thread/INFO]: [Essentials] Using locale en
+[03:34:29] [Server thread/INFO]: [Essentials] ServerListPingEvent: Spigot iterator API
+[03:34:29] [Thread-5/WARN]: [gg.playit.control.ChannelSetup] Got IO error working with :/[2602:fbaf:80c:0:0:0:0:1]:5525, error : java.net.SocketException: Network is unreachable
+[03:34:29] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] request queued, waiting 1 second before resend
+[03:34:29] [Server thread/INFO]: [Essentials] Starting Metrics. Opt-out using the global bStats config.
+[03:34:29] [Server thread/WARN]: [Essentials] Detected supported permissions plugin LuckPerms without Vault installed.
+[03:34:29] [Server thread/WARN]: [Essentials] Features such as chat prefixes/suffixes and group-related functionality will not work until you install Vault.
+[03:34:29] [Server thread/INFO]: [Essentials] Using superperms-based permissions.
+[03:34:29] [Server thread/INFO]: [Chunky] Enabling Chunky v1.5.3
+[03:34:29] [Server thread/INFO]: [GriefPrevention] Enabling GriefPrevention v16.18.7
+[03:34:29] [Server thread/INFO]: [GriefPrevention] Finished loading configuration.
+[03:34:29] [Server thread/INFO]: [GriefPrevention] 0 total claims loaded.
+[03:34:29] [Server thread/INFO]: [GriefPrevention] Customizable messages loaded.
+[03:34:29] [Server thread/INFO]: [GriefPrevention] Finished loading data (File Mode).
+[03:34:30] [Server thread/INFO]: [GriefPrevention] Boot finished.
+[03:34:30] [Server thread/INFO]: [spark] Starting background profiler...
+[03:34:30] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] found minecraft java tunnel: reminded-continuous.tun.ply.gg
+[03:34:30] [Thread-5/INFO]: playit.gg: tunnel setup
+[03:34:30] [Thread-5/INFO]: playit.gg: reminded-continuous.tun.ply.gg
+[03:34:31] [Server thread/INFO]: [PlaceholderAPI] Placeholder expansion registration initializing...
+[03:34:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[sinhton]'/minecraft:overworld
+[03:34:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[sinhton]'/minecraft:the_nether
+[03:34:31] [Server thread/INFO]: Saving chunks for level 'ServerLevel[sinhton]'/minecraft:the_end
+[03:34:31] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[03:34:31] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[03:34:31] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[03:34:31] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[03:34:31] [Server thread/INFO]: Running delayed init tasks
+[03:34:31] [Craft Scheduler Thread - 1 - Essentials/INFO]: [Essentials] Fetching version information...
+[03:34:31] [Craft Scheduler Thread - 2 - ViaVersion/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.
+[03:34:31] [Server thread/INFO]: [gg.playit.minecraft.PlayitPipelineInjector] injected playit header decoder into server channel: [id: 0x7461a857, L:/[0:0:0:0:0:0:0:0]:25565]
+[03:34:31] [Server thread/INFO]: [gg.playit.minecraft.PlayitBukkit] playit header decoder injected into server pipeline
+[03:34:31] [Server thread/INFO]: Done (21.046s)! For help, type "help"
+[03:34:31] [Server thread/INFO]: [PlaceholderAPI] Successfully registered external expansion: luckperms [5.4-R2]
+[03:34:31] [Server thread/INFO]: 1 placeholder hook(s) registered!
+[03:35:49] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=123.18.242.42:52411, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 108, -109, -71, -35, -26, 60, -14, 123, 18, -14, 42, -52, -69, 52, 44, 49, 55, -85, 8, 106, -122, 118, 21, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, 110, 18, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 11, 0, 38, 37, 0, -120, 6, 30, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, 26, -40, 92, 84, 14, -125, 82, -106, -16, -117, -50, -117, -75, 51, 20, -97], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[03:35:49] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[03:35:49] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[03:35:49] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[03:35:49] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[03:35:49] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[03:35:49] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[03:35:49] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[03:35:49] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /123.18.242.42:52411
+[03:35:49] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[03:36:38] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=123.18.242.42:52453, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 108, -109, -71, -35, -26, 60, -14, 123, 18, -14, 42, -52, -27, 115, -74, 6, -126, -85, 8, 106, -122, 118, 70, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, -125, 93, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 1, 0, 38, 37, 0, -120, 6, 30, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, 59, -34, -30, -84, -123, -46, 1, 23, -124, -1, 127, -18, -44, -100, -106, 113], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[03:36:38] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[03:36:38] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[03:36:38] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[03:36:38] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[03:36:38] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[03:36:38] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[03:36:38] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[03:36:38] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /123.18.242.42:52453
+[03:36:38] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[03:36:42] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=123.18.242.42:52458, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 109, -109, -71, -35, -26, 60, -14, 123, 18, -14, 42, -52, -22, 121, 46, 69, 127, -85, 8, 106, -122, 118, 74, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, -102, 89, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 2, 0, 39, 38, 0, -120, 6, 31, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 46, 60, -14, 2, 59, 32, -54, 32, -122, -64, 106, 65, 72, -39, -40, -109, -89, -109, 50, 68], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[03:36:42] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[03:36:42] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[03:36:42] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[03:36:42] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[03:36:42] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[03:36:42] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[03:36:42] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[03:36:42] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /123.18.242.42:52458
+[03:36:42] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[03:36:42] [User Authenticator #0/INFO]: UUID of player trumheocon2 is 49535473-cbf4-315b-b9f6-422601dc7a2b
+[03:36:42] [Server thread/INFO]: [HorriblePlayerLoginEventHack] You have plugins listening to the PlayerLoginEvent, this will cause re-configuration APIs to be unavailable: [LuckPerms, GriefPrevention]
+[03:36:44] [Server thread/INFO]: trumheocon2 joined the game
+[03:36:45] [Server thread/INFO]: trumheocon2[/123.18.242.42:52458] logged in with entity id 1 at ([minecraft:overworld]194.42335081998382, 72.0, -27.26510045159601)
+[03:37:16] [nioEventLoopGroup-2-1/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to tunnel
+[03:37:16] [Server thread/INFO]: trumheocon2 lost connection: Disconnected
+[03:37:16] [Server thread/INFO]: [Owner] trumheocon2 left the game
+[03:37:16] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=123.18.242.42:52483, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 108, -109, -71, -35, -26, 60, -14, 123, 18, -14, 42, -51, 3, 95, 88, -9, 79, -85, 8, 106, -122, 118, 108, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, 74, 42, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 15, 0, 38, 37, 0, -120, 6, 30, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, -75, -128, 117, 101, 120, -4, 29, -118, -10, -118, 12, 45, -125, -39, 32, 9], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[03:37:16] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[03:37:16] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[03:37:16] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[03:37:16] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[03:37:16] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[03:37:16] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[03:37:16] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[03:37:16] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /123.18.242.42:52483
+[03:37:16] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[03:38:31] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[03:42:32] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[03:46:32] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[03:50:32] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[03:54:33] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[03:58:33] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[04:02:33] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[04:06:34] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[04:09:45] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=123.18.242.42:54056, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 108, -109, -71, -35, -26, 60, -14, 123, 18, -14, 42, -45, 40, -68, -12, -117, -18, -85, 8, 106, -122, 126, 9, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, -125, -55, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 6, 0, 38, 37, 0, -120, 6, 30, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, -91, 31, 11, 54, 94, 52, 111, -66, 5, 2, 59, -127, -24, -76, -100, 45], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[04:09:45] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[04:09:45] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[04:09:45] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[04:09:45] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[04:09:45] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[04:09:45] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[04:09:45] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[04:09:45] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /123.18.242.42:54056
+[04:09:45] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[04:09:45] [nioEventLoopGroup-2-1/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to tunnel
+[04:09:46] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=123.18.242.42:54058, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 109, -109, -71, -35, -26, 60, -14, 123, 18, -14, 42, -45, 42, -121, -127, -55, -59, -85, 8, 106, -122, 126, 10, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, -100, -97, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 5, 0, 39, 38, 0, -120, 6, 31, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 46, 60, -14, 2, 106, 124, -33, 13, 11, 54, 43, 68, -62, -83, -95, -94, 5, 29, 1, 42], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[04:09:46] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[04:09:46] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[04:09:46] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[04:09:46] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[04:09:46] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[04:09:46] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[04:09:46] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[04:09:46] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /123.18.242.42:54058
+[04:09:46] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[04:09:46] [User Authenticator #1/INFO]: UUID of player trumheocon2 is 49535473-cbf4-315b-b9f6-422601dc7a2b
+[04:09:47] [Server thread/INFO]: trumheocon2 joined the game
+[04:09:47] [Server thread/INFO]: trumheocon2[/123.18.242.42:54058] logged in with entity id 236 at ([minecraft:overworld]218.31259477085817, 68.0, 10.849200095562498)
+[04:10:18] [Server thread/INFO]: trumheocon2 issued server command: /time set day
+[04:10:34] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[04:10:54] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=116.98.245.104:29925, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 108, -109, -71, -35, -26, 60, -14, 116, 98, -11, 104, 116, -27, 70, -2, -13, -107, -85, 8, 106, -122, 126, 78, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, 65, 112, -85, 8, 0, 0, 0, 0, 18, 0, 0, 0, 0, 0, 0, 0, 1, 0, 5, 0, 38, 37, 0, -120, 6, 30, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, 64, 74, 111, -87, 108, -107, 37, 81, 121, 39, 39, 71, -110, -64, 15, -54], tunnelServerId=0, tunnelId=4536066, dataCenterId=18, portOffset=0}
+[04:10:54] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[04:10:54] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[04:10:54] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[04:10:54] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[04:10:54] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[04:10:54] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[04:10:54] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[04:10:54] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /116.98.245.104:29925
+[04:10:54] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[04:10:55] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=14.186.157.106:55244, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 108, -109, -71, -35, -26, 60, -14, 14, -70, -99, 106, -41, -52, 32, 39, -120, 121, -85, 8, 106, -122, 126, 79, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, -11, 84, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 10, 0, 38, 37, 0, -120, 6, 30, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, -37, 52, -43, -121, 12, -8, -103, 77, 111, 100, -59, -105, -98, 47, 97, -97], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[04:10:55] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[04:10:55] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[04:10:55] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[04:10:55] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[04:10:55] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[04:10:55] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[04:10:55] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[04:10:55] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /14.186.157.106:55244
+[04:10:55] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[04:10:59] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=116.98.245.104:21730, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 109, -109, -71, -35, -26, 60, -14, 116, 98, -11, 104, 84, -30, 93, 67, 2, -127, -85, 8, 106, -122, 126, 83, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, 78, 91, -85, 8, 0, 0, 0, 0, 18, 0, 0, 0, 0, 0, 0, 0, 1, 0, 4, 0, 39, 38, 0, -120, 6, 31, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 46, 60, -14, 2, -60, -97, 77, -67, 95, 1, -113, 80, -123, -20, -63, 57, -93, 8, -116, 88], tunnelServerId=0, tunnelId=4536066, dataCenterId=18, portOffset=0}
+[04:10:59] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[04:10:59] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[04:10:59] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[04:10:59] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[04:10:59] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[04:10:59] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[04:10:59] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[04:10:59] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /116.98.245.104:21730
+[04:10:59] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[04:10:59] [User Authenticator #2/INFO]: UUID of player lauracafe is e1d71e5b-7f2d-3e87-ae28-0bab066991a3
+[04:10:59] [Server thread/INFO]: lauracafe joined the game
+[04:10:59] [Server thread/INFO]: lauracafe[/116.98.245.104:21730] logged in with entity id 581 at ([minecraft:overworld]158.97773974002678, -40.975575911786315, -327.1324311713342)
+[04:11:00] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=14.186.157.106:53685, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 109, -109, -71, -35, -26, 60, -14, 14, -70, -99, 106, -47, -75, 118, 48, -107, -60, -85, 8, 106, -122, 126, 84, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, -42, -98, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 1, 0, 39, 38, 0, -120, 6, 31, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 46, 60, -14, 2, -4, 64, -44, -52, -126, 40, -101, -88, 104, -53, -47, 83, -41, 94, 105, -46], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[04:11:00] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[04:11:00] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[04:11:00] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[04:11:00] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[04:11:00] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[04:11:00] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[04:11:00] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[04:11:00] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /14.186.157.106:53685
+[04:11:00] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[04:11:01] [User Authenticator #3/INFO]: UUID of player loki is 83691f3c-9a80-3aa2-bc40-9b28f16b138c
+[04:11:01] [Server thread/INFO]: lauracafe suffocated in a wall
+[04:11:02] [Server thread/INFO]: loki joined the game
+[04:11:02] [Server thread/INFO]: loki[/14.186.157.106:53685] logged in with entity id 624 at ([minecraft:overworld]198.3364644794204, 72.0, -24.85118768200087)
+[04:12:05] [Server thread/INFO]: [Loki] loki has made the advancement [Best Friends Forever]
+[04:12:11] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=113.172.117.77:63214, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 108, -109, -71, -35, -26, 60, -14, 113, -84, 117, 77, -10, -18, 124, 59, -50, -43, -85, 8, 106, -122, 126, -101, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, -21, -80, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 10, 0, 38, 37, 0, -120, 6, 30, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, 4, -120, -117, 13, -55, -14, 33, -40, -87, 29, 9, -33, 107, -121, 102, -112], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[04:12:11] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[04:12:11] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[04:12:11] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[04:12:11] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[04:12:11] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[04:12:11] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[04:12:11] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[04:12:11] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /113.172.117.77:63214
+[04:12:11] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[04:12:13] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=113.172.117.77:63223, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 109, -109, -71, -35, -26, 60, -14, 113, -84, 117, 77, -10, -9, -7, -107, -44, -1, -85, 8, 106, -122, 126, -99, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, -37, -39, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 9, 0, 39, 38, 0, -120, 6, 31, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 46, 60, -14, 2, -30, 20, 89, 21, 106, 14, 48, 123, -106, -33, -4, 36, 67, 119, -66, -44], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[04:12:13] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[04:12:13] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[04:12:13] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[04:12:13] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[04:12:13] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[04:12:13] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[04:12:13] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[04:12:13] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /113.172.117.77:63223
+[04:12:13] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[04:12:14] [User Authenticator #4/INFO]: UUID of player hieuthu24 is be242428-3955-3a1a-84c5-4ae226f4dde1
+[04:12:15] [Server thread/INFO]: hieuthu24 joined the game
+[04:12:15] [Server thread/INFO]: hieuthu24[/113.172.117.77:63223] logged in with entity id 1015 at ([minecraft:overworld]189.25749881769795, 79.32861246156749, -27.627402186360907)
+[04:12:35] [Async Chat Thread - #0/INFO]: [Not Secure] <hieuthu24> cho toi rank nx
+[04:12:42] [Async Chat Thread - #0/INFO]: [Not Secure] <hieuthu24> rank hcker
+[04:13:20] [Async Chat Thread - #0/INFO]: [Not Secure] <hieuthu24> cho toi rank di
+[04:13:31] [Server thread/INFO]: trumheocon2 issued server command: /lp user hieuthu24 parent set member
+[04:13:31] [luckperms-command-executor/INFO]: [LP] LOG > (trumheocon2) [U] (hieuthu24)
+[04:13:31] [luckperms-command-executor/INFO]: [LP] LOG > parent set member
+[04:13:36] [Async Chat Thread - #0/INFO]: [Not Secure] <hieuthu24> bro
+[04:13:45] [Server thread/INFO]: trumheocon2 issued server command: /lp user lauracafe parent set member
+[04:13:45] [luckperms-command-executor/INFO]: [LP] LOG > (trumheocon2) [U] (lauracafe)
+[04:13:45] [luckperms-command-executor/INFO]: [LP] LOG > parent set member
+[04:13:51] [Async Chat Thread - #0/INFO]: [Not Secure] <hieuthu24> cho toi rank
+[04:13:57] [Server thread/INFO]: trumheocon2 issued server command: /gamemode survival @a
+[04:13:58] [Async Chat Thread - #0/INFO]: [Not Secure] <hieuthu24> rank thanh vien la sao
+[04:14:03] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=118.71.92.159:49887, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 109, -109, -71, -35, -26, 60, -14, 118, 71, 92, -97, -62, -33, 80, 44, 9, 67, -85, 8, 106, -122, 127, 11, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, -56, 29, -85, 8, 0, 0, 0, 0, 36, 0, 0, 0, 0, 0, 0, 0, 2, 0, 16, 0, 39, 38, 0, -120, 6, 31, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 46, 60, -14, 2, 18, 103, -89, -110, 43, 69, -93, -28, 59, 25, 109, -106, -120, -115, -79, -96], tunnelServerId=0, tunnelId=4536066, dataCenterId=36, portOffset=0}
+[04:14:03] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[04:14:03] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[04:14:03] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[04:14:03] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[04:14:03] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[04:14:03] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[04:14:03] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[04:14:03] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /118.71.92.159:49887
+[04:14:03] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[04:14:03] [User Authenticator #5/INFO]: UUID of player binbeo is adbd2856-6802-353d-a5ef-b1f1f9030da6
+[04:14:05] [Server thread/INFO]: binbeo joined the game
+[04:14:05] [Server thread/INFO]: binbeo[/118.71.92.159:49887] logged in with entity id 1340 at ([minecraft:overworld]183.5, 69.0, -17.5)
+[04:14:05] [Async Chat Thread - #0/INFO]: [Not Secure] <hieuthu24> rank fa ki cuu loki
+[04:14:08] [Server thread/INFO]: trumheocon2 issued server command: /deop @a
+[04:14:08] [Server thread/INFO]: [[Owner] trumheocon2: Made trumheocon2 no longer a server operator]
+[04:14:12] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=113.172.117.77:63358, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 108, -109, -71, -35, -26, 60, -14, 113, -84, 117, 77, -9, 126, -125, 37, -106, 81, -85, 8, 106, -122, 127, 20, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, -104, 44, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 12, 0, 38, 37, 0, -120, 6, 30, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, -18, -58, 34, 111, -65, 70, 118, -108, -116, 64, 4, 126, -25, -117, 100, 28], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[04:14:12] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[04:14:12] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[04:14:12] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[04:14:12] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[04:14:12] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[04:14:12] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[04:14:12] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[04:14:12] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /113.172.117.77:63358
+[04:14:12] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[04:14:13] [nioEventLoopGroup-2-3/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to tunnel
+[04:14:13] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=113.172.117.77:63361, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 109, -109, -71, -35, -26, 60, -14, 113, -84, 117, 77, -9, -127, 72, -97, -10, 5, -85, 8, 106, -122, 127, 21, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, 95, -33, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 16, 0, 39, 38, 0, -120, 6, 31, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 46, 60, -14, 2, 105, 15, 95, 86, 121, 9, 23, -83, 81, -11, 57, -66, -104, -79, -52, 57], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[04:14:13] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[04:14:13] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[04:14:13] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[04:14:13] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[04:14:13] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[04:14:13] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[04:14:13] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[04:14:13] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /113.172.117.77:63361
+[04:14:13] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[04:14:14] [User Authenticator #6/INFO]: UUID of player hieuthu124 is f03e2f93-11c8-3970-a224-ad0c6238d0b3
+[04:14:16] [Server thread/INFO]: hieuthu124 joined the game
+[04:14:16] [Server thread/INFO]: hieuthu124[/113.172.117.77:63361] logged in with entity id 1404 at ([minecraft:overworld]191.22542914855507, 79.19138403397545, -26.632838891520908)
+[04:14:22] [Async Chat Thread - #0/INFO]: [Not Secure] <hieuthu24> cht cs mat do ko og
+[04:14:30] [Server thread/INFO]: trumheocon2 issued server command: /lp user hieuthu124 parent set member
+[04:14:30] [luckperms-command-executor/INFO]: [LP] LOG > (trumheocon2) [U] (hieuthu124)
+[04:14:30] [luckperms-command-executor/INFO]: [LP] LOG > parent set member
+[04:14:34] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[04:14:39] [Server thread/INFO]: trumheocon2 issued server command: /lp user binbeo parent set member
+[04:14:39] [luckperms-command-executor/INFO]: [LP] LOG > (trumheocon2) [U] (binbeo)
+[04:14:39] [luckperms-command-executor/INFO]: [LP] LOG > parent set member
+[04:14:52] [Server thread/INFO]: trumheocon2 issued server command: /gamemode survival @a
+[04:15:01] [Server thread/INFO]: trumheocon2 issued server command: /gamemode survival **
+[04:15:03] [Server thread/INFO]: trumheocon2 issued server command: /gamemode survival *
+[04:15:06] [Async Chat Thread - #0/INFO]: [Not Secure] <binbeo> hello
+[04:15:10] [Async Chat Thread - #0/INFO]: [Not Secure] <trumheocon2> hola
+[04:15:16] [Async Chat Thread - #0/INFO]: [Not Secure] <binbeo> cam on ong nha
+[04:15:21] [Async Chat Thread - #0/INFO]: [Not Secure] <trumheocon2> ok
+[04:15:26] [Server thread/INFO]: trumheocon2 issued server command: /op trumheocon2
+[04:15:26] [Server thread/INFO]: [[Owner] trumheocon2: Made trumheocon2 a server operator]
+[04:15:28] [Async Chat Thread - #0/INFO]: [Not Secure] <trumheocon2> :>
+[04:15:33] [Server thread/INFO]: [Thành viên] hieuthu124 has made the advancement [Diamonds!]
+[04:15:36] [Server thread/INFO]: [Thành viên] hieuthu124 has made the advancement [Acquire Hardware]
+[04:15:38] [Server thread/INFO]: [Thành viên] hieuthu124 has made the advancement [Stone Age]
+[04:15:44] [nioEventLoopGroup-2-3/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to tunnel
+[04:15:44] [Server thread/INFO]: hieuthu24 lost connection: Disconnected
+[04:15:44] [Server thread/INFO]: [Thành viên] hieuthu24 left the game
+[04:15:47] [Async Chat Thread - #0/INFO]: [Not Secure] <binbeo> ???
+[04:15:50] [Server thread/INFO]: lauracafe issued server command: /??
+[04:15:52] [Async Chat Thread - #0/INFO]: [Not Secure] <hieuthu124> j the
+[04:15:53] [Server thread/INFO]: trumheocon2 issued server command: /claimbook trumheocon2
+[04:15:53] [Async Chat Thread - #0/INFO]: [Not Secure] <binbeo> sao nhanh vay
+[04:15:53] [Async Chat Thread - #0/INFO]: [Not Secure] <lauracafe> ???
+[04:16:00] [Server thread/INFO]: hieuthu124 issued server command: /
+[04:16:14] [Async Chat Thread - #0/INFO]: [Not Secure] <hieuthu124> t lay acc chinh hqua chs vo cay
+[04:16:20] [Async Chat Thread - #0/INFO]: [Not Secure] <hieuthu124> vo dua do thoi acc kia abi j r
+[04:16:26] [Server thread/INFO]: trumheocon2 issued server command: /acb trumheocon2 100000000000000000000000
+[04:16:29] [Async Chat Thread - #0/INFO]: [Not Secure] <hieuthu124> anh lioki au oi
+[04:16:30] [Server thread/INFO]: trumheocon2 issued server command: /acb trumheocon2 1000000000000
+[04:16:33] [Server thread/INFO]: trumheocon2 issued server command: /acb trumheocon2 100000000
+[04:16:33] [Server thread/INFO]: [GriefPrevention] trumheocon2 adjusted trumheocon2's bonus claim blocks by 100000000.
+[04:16:49] [Server thread/INFO]: trumheocon2 issued server command: /trust
+[04:16:56] [Server thread/INFO]: trumheocon2 issued server command: /trust trumheocon2
+[04:17:17] [Async Chat Thread - #0/INFO]: [Not Secure] <hieuthu124> anh loki di chill ha
+[04:17:21] [Async Chat Thread - #0/INFO]: [Not Secure] <hieuthu124> de em toi cho anh
+[04:17:36] [Server thread/INFO]: trumheocon2 issued server command: /tp loki
+[04:17:40] [Async Chat Thread - #0/INFO]: [Not Secure] <hieuthu124> cs tp ko og
+[04:17:42] [Async Chat Thread - #0/INFO]: [Not Secure] <hieuthu124> heo
+[04:17:43] [Server thread/INFO]: trumheocon2 issued server command: /co
+[04:17:45] [Async Chat Thread - #1/INFO]: [Not Secure] <trumheocon2> co
+[04:17:48] [Async Chat Thread - #1/INFO]: [Not Secure] <trumheocon2> hack
+[04:17:48] [Async Chat Thread - #1/INFO]: [Not Secure] <hieuthu124> thk kia ad con em hck
+[04:17:55] [Async Chat Thread - #1/INFO]: [Not Secure] <hieuthu124> =)
+[04:18:00] [Async Chat Thread - #1/INFO]: [Not Secure] <trumheocon2> a co chiem dat day
+[04:18:12] [Async Chat Thread - #1/INFO]: [Not Secure] <hieuthu124> e cho toi mace di trumheo
+[04:18:20] [Async Chat Thread - #1/INFO]: [Not Secure] <trumheocon2> ko
+[04:18:24] [Async Chat Thread - #1/INFO]: [Not Secure] <hieuthu124> mace thuong thoi cx dc =)
+[04:18:35] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[04:18:42] [Async Chat Thread - #1/INFO]: [Not Secure] <hieuthu124> may og kia di tim vung dat ms ko
+[04:18:52] [Async Chat Thread - #1/INFO]: [Not Secure] <hieuthu124> laura bin
+[04:18:58] [Server thread/INFO]: [Thành viên] binbeo has made the advancement [Stone Age]
+[04:19:11] [Server thread/WARN]: trumheocon2 moved wrongly!
+[04:19:15] [Async Chat Thread - #2/INFO]: [Not Secure] <hieuthu124> di kiem lang ko anh
+[04:19:28] [Async Chat Thread - #2/INFO]: [Not Secure] <hieuthu124> e heo hck og la hck j bnhiu tien
+[04:19:46] [Server thread/INFO]: [Thành viên] lauracafe was doomed to fall by Creeper
+[04:19:53] [Async Chat Thread - #2/INFO]: [Not Secure] <lauracafe> vai
+[04:20:04] [Async Chat Thread - #2/INFO]: [Not Secure] <lauracafe> chet mat do a
+[04:20:09] [Async Chat Thread - #2/INFO]: [Not Secure] <trumheocon2> ko
+[04:20:17] [Async Chat Thread - #2/INFO]: [Not Secure] <lauracafe> sao toi mat
+[04:20:41] [Async Chat Thread - #2/INFO]: [Not Secure] <lauracafe> vãi lìn ông ơi ;(((
+[04:20:42] [Server thread/INFO]: trumheocon2 issued server command: /gamerule keep_inventory true
+[04:20:42] [Server thread/INFO]: [[Owner] trumheocon2: Gamerule keep_inventory is now set to: true]
+[04:20:49] [Server thread/INFO]: trumheocon2 issued server command: /clear
+[04:20:50] [Async Chat Thread - #2/INFO]: [Not Secure] <hieuthu124> j the
+[04:20:50] [Server thread/INFO]: [[Owner] trumheocon2: Set own game mode to Creative Mode]
+[04:20:52] [Server thread/INFO]: [[Owner] trumheocon2: Set own game mode to Spectator Mode]
+[04:20:57] [Async Chat Thread - #2/INFO]: [Not Secure] <hieuthu124> e heo cho toi thit dc ko
+[04:21:05] [Server thread/INFO]: trumheocon2 issued server command: /tp hieuthu124
+[04:21:14] [Async Chat Thread - #2/INFO]: [Not Secure] <trumheocon2> go lenh kit la dc
+[04:21:17] [Server thread/INFO]: hieuthu124 issued server command: /kit
+[04:21:17] [Server thread/INFO]: [Essentials] hieuthu124 was denied access to command.
+[04:21:20] [Async Chat Thread - #2/INFO]: [Not Secure] <hieuthu124> cs dau =)
+[04:21:24] [Server thread/INFO]: lauracafe issued server command: /kit
+[04:21:24] [Server thread/INFO]: [Essentials] lauracafe was denied access to command.
+[04:21:31] [Server thread/INFO]: trumheocon2 issued server command: /kit tools hieuthu124
+[04:21:33] [Server thread/INFO]: hieuthu124 issued server command: /kit
+[04:21:33] [Server thread/INFO]: [Essentials] hieuthu124 was denied access to command.
+[04:21:38] [Server thread/INFO]: lauracafe issued server command: /kit
+[04:21:38] [Server thread/INFO]: [Essentials] lauracafe was denied access to command.
+[04:21:40] [Server thread/INFO]: hieuthu124 issued server command: /kit
+[04:21:40] [Server thread/INFO]: [Essentials] hieuthu124 was denied access to command.
+[04:21:41] [Server thread/INFO]: trumheocon2 issued server command: /tp loki
+[04:21:44] [Server thread/INFO]: hieuthu124 issued server command: /kit tool
+[04:21:44] [Server thread/INFO]: [Essentials] hieuthu124 was denied access to command.
+[04:21:46] [Async Chat Thread - #2/INFO]: [Not Secure] <hieuthu124> cs j dau
+[04:21:59] [Server thread/INFO]: trumheocon2 issued server command: /kit tools hieuthu124
+[04:22:05] [Async Chat Thread - #2/INFO]: [Not Secure] <trumheocon2> r do
+[04:22:11] [Server thread/INFO]: hieuthu124 issued server command: /kit
+[04:22:11] [Server thread/INFO]: [Essentials] hieuthu124 was denied access to command.
+[04:22:13] [Server thread/INFO]: trumheocon2 issued server command: /tp hieuthu124
+[04:22:15] [Async Chat Thread - #2/INFO]: [Not Secure] <hieuthu124> van k ocs
+[04:22:20] [Async Chat Thread - #2/INFO]: [Not Secure] <lauracafe> tra do cho toi:(((
+[04:22:28] [Async Chat Thread - #2/INFO]: [Not Secure] <hieuthu124> di kiem lang ko ah
+[04:22:35] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[04:22:37] [Async Chat Thread - #2/INFO]: [Not Secure] <trumheocon2> co roi
+[04:22:41] [Async Chat Thread - #2/INFO]: [Not Secure] <hieuthu124> lang dau
+[04:22:43] [Async Chat Thread - #1/INFO]: [Not Secure] <trumheocon2> ko co thi chiu
+[04:22:46] [Server thread/INFO]: hieuthu124 issued server command: /kit
+[04:22:46] [Server thread/INFO]: [Essentials] hieuthu124 was denied access to command.
+[04:23:03] [Async Chat Thread - #1/INFO]: [Not Secure] <trumheocon2> ko
+[04:23:18] [Server thread/WARN]: hieuthu124 moved wrongly!
+[04:23:22] [Async Chat Thread - #1/INFO]: [Not Secure] <hieuthu124> ok ok anh
+[04:23:29] [Server thread/INFO]: trumheocon2 issued server command: /tp binbeo loki
+[04:23:40] [Server thread/INFO]: trumheocon2 issued server command: /tp lauracafe loki
+[04:24:33] [Async Chat Thread - #3/INFO]: [Not Secure] <lauracafe> cam do ho toi vx
+[04:24:34] [Async Chat Thread - #3/INFO]: [Not Secure] <trumheocon2> cam bay trong server nha
+[04:24:40] [Async Chat Thread - #3/INFO]: [Not Secure] <trumheocon2> ko tui cai anti cheat
+[04:24:41] [Async Chat Thread - #3/INFO]: [Not Secure] <hieuthu124> ok ok
+[04:24:50] [Async Chat Thread - #3/INFO]: [Not Secure] <hieuthu124> gan cht cs bay dc ko =)
+[04:24:58] [Async Chat Thread - #4/INFO]: [Not Secure] <trumheocon2> nah
+[04:25:03] [Async Chat Thread - #4/INFO]: [Not Secure] <hieuthu124> trolll thoi
+[04:25:04] [Server thread/INFO]: trumheocon2 issued server command: /tp binbeo loki
+[04:25:17] [Async Chat Thread - #4/INFO]: [Not Secure] <hieuthu124> cs mak anh
+[04:25:20] [Async Chat Thread - #4/INFO]: [Not Secure] <binbeo> dung tlp bua baio ong
+[04:25:24] [Async Chat Thread - #4/INFO]: [Not Secure] <binbeo> :0
+[04:25:26] [Server thread/INFO]: [Thành viên] lauracafe was slain by Zombie
+[04:25:31] [Server thread/INFO]: hieuthu124 issued server command: /tpa loki
+[04:25:32] [Async Chat Thread - #4/INFO]: [Not Secure] <hieuthu124> do
+[04:25:37] [Async Chat Thread - #4/INFO]: [Not Secure] <hieuthu124> cs mak
+[04:25:56] [Async Chat Thread - #4/INFO]: [Not Secure] <hieuthu124> ko di kiem lang ha ae
+[04:26:00] [Async Chat Thread - #4/INFO]: [Not Secure] <hieuthu124> nhabanbun ko mo sv di
+[04:26:35] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[04:26:53] [Async Chat Thread - #4/INFO]: [Not Secure] <hieuthu124> di kiem lang ko ae
+[04:27:31] [Server thread/INFO]: [Thành viên] binbeo has made the advancement [Monster Hunter]
+[04:27:53] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> e cam bay chu k ocs cam thuyen bay dung ko =)
+[04:28:25] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> em ke 2 mioeng thit
+[04:28:36] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> a quen em cs lo mak
+[04:29:18] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> anh
+[04:29:22] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> anh di dau v
+[04:29:52] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> ae oi kiem thay lang chx
+[04:30:13] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> kiem lang di anh =(
+[04:30:16] [Server thread/INFO]: [Thành viên] binbeo has made the advancement [Getting an Upgrade]
+[04:30:31] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> bin vs laura tp qua tui di
+[04:30:36] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[04:30:49] [Async Chat Thread - #5/INFO]: [Not Secure] <lauracafe> tutu toi mine da
+[04:31:19] [Server thread/INFO]: [Not Secure] [Server] tui xem live do nha fly la cai anti cheat day
+[04:31:28] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> umm
+[04:31:41] [Async Chat Thread - #5/INFO]: [Not Secure] <binbeo> lang ne
+[04:31:43] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> toi lo rot hang thi topi bay len nha =)
+[04:31:49] [Server thread/INFO]: hieuthu124 issued server command: /tpa bin
+[04:31:53] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> tp bin di anh
+[04:32:02] [Async Chat Thread - #5/INFO]: [Not Secure] <binbeo> lam sao
+[04:32:02] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> lang dau
+[04:32:06] [Async Chat Thread - #6/INFO]: [Not Secure] <binbeo> day
+[04:32:09] [Async Chat Thread - #6/INFO]: [Not Secure] <hieuthu124> cho qua
+[04:32:10] [Async Chat Thread - #6/INFO]: [Not Secure] <hieuthu124> vs
+[04:32:17] [Server thread/INFO]: hieuthu124 issued server command: /tpa bin
+[04:32:18] [Async Chat Thread - #5/INFO]: [Not Secure] <binbeo> lam sao de tp het
+[04:32:27] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> a/tpaccept
+[04:32:38] [Server thread/INFO]: [Not Secure] [Server] tu tim
+[04:32:40] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> a loki kiem dc lang dc lam
+[04:32:50] [Server thread/INFO]: binbeo issued server command: /accesstrust
+[04:33:02] [Async Chat Thread - #5/INFO]: [Not Secure] <binbeo> ko du quyen
+[04:33:10] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> o wtf
+[04:33:18] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> dau og thu gui tp tui di
+[04:33:19] [Async Chat Thread - #5/INFO]: [Not Secure] <binbeo> phai dc ong yu cho moi dc
+[04:33:24] [Server thread/INFO]: hieuthu124 issued server command: /tpaccept'
+[04:33:27] [Server thread/INFO]: hieuthu124 issued server command: /tpaccept
+[04:33:33] [Async Chat Thread - #5/INFO]: [Not Secure] <binbeo> tp ong mat lang
+[04:33:55] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> thi co 3 s r ong nhay ra cho no ko bi dich chuyen
+[04:34:05] [Server thread/INFO]: [Not Secure] [Server] tp den ai
+[04:34:10] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> anh loki cx tim thay lang r nek
+[04:34:12] [Async Chat Thread - #5/INFO]: [Not Secure] <binbeo> tui
+[04:34:18] [Async Chat Thread - #6/INFO]: [Not Secure] <hieuthu124> toi tp den bin
+[04:34:29] [Server thread/INFO]: [Not Secure] [Server] den ai
+[04:34:33] [Async Chat Thread - #6/INFO]: [Not Secure] <hieuthu124> den bin
+[04:34:36] [Server thread/INFO]: [Not Secure] [Server] ok
+[04:34:36] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[04:34:37] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> binbeo a
+[04:34:59] [Server thread/INFO]: [Essentials] CONSOLE issued server command: /tp hieuthu124 binbeo
+[04:35:09] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> lang hoi xau nha
+[04:35:14] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> hay qua lang anh loki di
+[04:35:32] [Async Chat Thread - #5/INFO]: [Not Secure] <binbeo> qua lang ong loki di
+[04:35:42] [Server thread/INFO]: hieuthu124 issued server command: /tpa loki
+[04:35:48] [Server thread/INFO]: binbeo issued server command: /tpa loki
+[04:35:53] [Server thread/INFO]: [Thành viên] lauracafe was slain by Spider
+[04:36:01] [Server thread/INFO]: lauracafe issued server command: /tpa loki
+[04:36:02] [Async Chat Thread - #5/INFO]: [Not Secure] <binbeo> anh loki cho em qua
+[04:36:09] [Server thread/INFO]: binbeo issued server command: /tpa loki
+[04:36:12] [Server thread/INFO]: loki issued server command: /tpaccept
+[04:36:21] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> aceept em nx
+[04:36:31] [Server thread/INFO]: hieuthu124 issued server command: /tpa loki
+[04:36:31] [Server thread/INFO]: binbeo issued server command: /tpa loki
+[04:36:33] [Server thread/INFO]: loki issued server command: /tpaccept
+[04:36:33] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> r anh
+[04:36:45] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> ua j ki v ta
+[04:36:52] [Server thread/INFO]: hieuthu124 issued server command: /tpa loki
+[04:36:54] [Server thread/INFO]: [Not Secure] [Server] loki beo
+[04:37:00] [Server thread/INFO]: hieuthu124 issued server command: /tpa loki
+[04:37:26] [Server thread/INFO]: [Not Secure] [Server] loc skeleton
+[04:37:30] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> dr
+[04:37:43] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> con mak anh
+[04:37:51] [Server thread/INFO]: [Not Secure] [Server] loc 9 tan
+[04:37:55] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> duoi day cs hang nek
+[04:38:27] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> xuong day anh
+[04:38:34] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> ko
+[04:38:36] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[04:38:47] [Server thread/INFO]: Unknown or incomplete command. See below for error
+sau co<--[HERE]
+[04:39:02] [Server thread/INFO]: [Not Secure] [Server] bat mat do nha :>
+[04:39:12] [Async Chat Thread - #5/INFO]: [Not Secure] <lauracafe> noo
+[04:39:24] [Server thread/INFO]: [Not Secure] [Server] troll
+[04:39:43] [Server thread/INFO]: [Not Secure] [Server] bat hadcore nha
+[04:39:47] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> thi dao thang xuong thoi
+[04:39:53] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> cht la ht
+[04:40:02] [Async Chat Thread - #5/INFO]: [Not Secure] <hieuthu124> ahcord
+[04:40:07] [Async Chat Thread - #6/INFO]: [Not Secure] <hieuthu124> neu harcord
+[04:40:15] [Server thread/INFO]: [Not Secure] [Server] dua
+[04:40:20] [Async Chat Thread - #6/INFO]: [Not Secure] <hieuthu124> tang nay k ocs kc dau anh
+[04:41:44] [Server thread/INFO]: hieuthu124 issued server command: /kit
+[04:41:44] [Server thread/INFO]: [Essentials] hieuthu124 was denied access to command.
+[04:41:47] [Server thread/WARN]: hieuthu124 moved wrongly!
+[04:42:01] [Async Chat Thread - #7/INFO]: [Not Secure] <hieuthu124> em ko hck rteal
+[04:42:02] [Async Chat Thread - #7/INFO]: [Not Secure] <hieuthu124> yen tam
+[04:42:13] [Async Chat Thread - #7/INFO]: [Not Secure] <hieuthu124> tang nay cs kc r nay
+[04:42:20] [Async Chat Thread - #7/INFO]: [Not Secure] <hieuthu124> em nhay xuong nc mak
+[04:42:24] [Async Chat Thread - #7/INFO]: [Not Secure] <hieuthu124> water drop
+[04:42:37] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[04:42:48] [Async Chat Thread - #7/INFO]: [Not Secure] <hieuthu124> o day la cs r
+[04:46:37] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[04:46:47] [Async Chat Thread - #9/INFO]: [Not Secure] <lauracafe> ae oi hang to vai
+[04:46:55] [Server thread/INFO]: [Thành viên] binbeo has made the advancement [Acquire Hardware]
+[04:47:00] [Server thread/INFO]: [Thành viên] binbeo has made the advancement [Isn't It Iron Pick]
+[04:47:12] [Async Chat Thread - #9/INFO]: [Not Secure] <hieuthu124> no ht can r
+[04:47:31] [Server thread/WARN]: hieuthu124 moved too quickly! -10.322653675463442,0.21955764287109503,-1.7069594049528405
+[04:47:35] [Server thread/WARN]: hieuthu124 moved wrongly!
+[04:48:09] [Async Chat Thread - #9/INFO]: [Not Secure] <hieuthu124> chac em phai kill no de em ko chich 3 mui =)
+[04:48:13] [Async Chat Thread - #9/INFO]: [Not Secure] <hieuthu124> cay to 7 mon
+[04:48:16] [Async Chat Thread - #9/INFO]: [Not Secure] <hieuthu124> =)
+[04:48:37] [Async Chat Thread - #9/INFO]: [Not Secure] <hieuthu124> no ht can r
+[04:49:26] [Async Chat Thread - #9/INFO]: [Not Secure] <hieuthu124> em hog noi la em cs 32 vien dau
+[04:49:52] [nioEventLoopGroup-2-1/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to tunnel
+[04:49:52] [Server thread/INFO]: hieuthu124 lost connection: Disconnected
+[04:49:52] [Server thread/INFO]: [Thành viên] hieuthu124 left the game
+[04:50:15] [nioEventLoopGroup-2-1/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to tunnel
+[04:50:15] [nioEventLoopGroup-2-1/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to tunnel
+[04:50:15] [Server thread/INFO]: lauracafe lost connection: Disconnected
+[04:50:15] [Server thread/INFO]: [Thành viên] lauracafe left the game
+[04:50:16] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=116.98.245.104:27663, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 108, -109, -71, -35, -26, 60, -14, 116, 98, -11, 104, 108, 15, 87, -111, 27, 126, -85, 8, 106, -122, -121, -120, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, -97, 89, -85, 8, 0, 0, 0, 0, 18, 0, 0, 0, 0, 0, 0, 0, 1, 0, 2, 0, 38, 37, 0, -120, 6, 30, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, 69, -54, 53, 32, -82, -38, -52, -115, -38, -113, 44, -67, 99, 62, -63, -87], tunnelServerId=0, tunnelId=4536066, dataCenterId=18, portOffset=0}
+[04:50:16] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[04:50:16] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[04:50:16] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[04:50:16] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[04:50:16] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[04:50:16] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[04:50:16] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[04:50:16] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /116.98.245.104:27663
+[04:50:16] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[04:50:29] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=113.172.117.77:63886, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 108, -109, -71, -35, -26, 60, -14, 113, -84, 117, 77, -7, -114, 120, -89, 74, 84, -85, 8, 106, -122, -121, -107, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, -15, 47, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 1, 0, 38, 37, 0, -120, 6, 30, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, 98, 25, -117, 29, 47, 99, -9, 85, 123, -116, 26, -128, -84, 65, 14, -110], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[04:50:29] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[04:50:29] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[04:50:29] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[04:50:29] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[04:50:29] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[04:50:29] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[04:50:29] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[04:50:29] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /113.172.117.77:63886
+[04:50:29] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[04:50:30] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=113.172.117.77:63889, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 109, -109, -71, -35, -26, 60, -14, 113, -84, 117, 77, -7, -111, 35, -17, 37, 7, -85, 8, 106, -122, -121, -106, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, -35, -31, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 12, 0, 39, 38, 0, -120, 6, 31, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 46, 60, -14, 2, 121, -6, 44, 31, -89, 47, 33, 4, -45, -13, 41, -48, 21, 17, 52, -116], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[04:50:30] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[04:50:30] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[04:50:30] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[04:50:30] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[04:50:30] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[04:50:30] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[04:50:30] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[04:50:30] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /113.172.117.77:63889
+[04:50:30] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[04:50:30] [User Authenticator #7/INFO]: UUID of player hieuthu124 is f03e2f93-11c8-3970-a224-ad0c6238d0b3
+[04:50:31] [Server thread/INFO]: hieuthu124 joined the game
+[04:50:31] [Server thread/INFO]: hieuthu124[/113.172.117.77:63889] logged in with entity id 23234 at ([minecraft:overworld]-121.0589897511961, 70.0, 1116.8713512769639)
+[04:50:39] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[04:51:43] [Async Chat Thread - #11/INFO]: [Not Secure] <hieuthu124> la con j
+[04:51:51] [Server thread/INFO]: [Thành viên] binbeo has made the advancement [Diamonds!]
+[04:51:53] [Async Chat Thread - #11/INFO]: [Not Secure] <hieuthu124> em tuong dao bang cup kc
+[04:52:09] [Async Chat Thread - #11/INFO]: [Not Secure] <hieuthu124> de em di lay mia cho
+[04:52:33] [Async Chat Thread - #12/INFO]: [Not Secure] <hieuthu124> em ko bt
+[04:53:05] [Async Chat Thread - #12/INFO]: [Not Secure] <hieuthu124> can cs cai de
+[04:53:08] [Async Chat Thread - #12/INFO]: [Not Secure] <hieuthu124> lm bang sat
+[04:53:29] [Async Chat Thread - #12/INFO]: [Not Secure] <hieuthu124> can nhieu sat lam anh xin thk chu sv di
+[04:53:33] [Async Chat Thread - #12/INFO]: [Not Secure] <hieuthu124> ko anh
+[04:53:51] [Server thread/INFO]: hieuthu124 issued server command: /rank
+[04:54:01] [Server thread/INFO]: hieuthu124 issued server command: /givepet
+[04:54:08] [Server thread/INFO]: hieuthu124 issued server command: /givepet loki
+[04:54:19] [Server thread/INFO]: hieuthu124 issued server command: /givepet cancel
+[04:54:39] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[04:54:54] [Async Chat Thread - #13/INFO]: [Not Secure] <hieuthu124> e bin
+[04:56:19] [Server thread/INFO]: trumheocon2 lost connection: Timed out
+[04:56:19] [Server thread/INFO]: [Owner] trumheocon2 left the game
+[04:56:33] [Async Chat Thread - #15/INFO]: [Not Secure] <hieuthu124> r
+[04:56:41] [Async Chat Thread - #15/INFO]: [Not Secure] <hieuthu124> o day
+[04:56:46] [Server thread/INFO]: [Loki] loki has made the advancement [Isn't It Scute?]
+[04:56:52] [Async Chat Thread - #15/INFO]: [Not Secure] <hieuthu124> anh dao ra j v
+[04:56:58] [Async Chat Thread - #15/INFO]: [Not Secure] <hieuthu124> vay do de lmj
+[04:57:25] [Async Chat Thread - #15/INFO]: [Not Secure] <hieuthu124> anh can vay de lmj
+[04:57:45] [Async Chat Thread - #15/INFO]: [Not Secure] <hieuthu124> de lmj v anh
+[04:58:13] [Async Chat Thread - #15/INFO]: [Not Secure] <hieuthu124> anh can ko em cho di bang thuyen cho
+[04:58:29] [Async Chat Thread - #15/INFO]: [Not Secure] <hieuthu124> boat flty =)
+[04:58:31] [Async Chat Thread - #15/INFO]: [Not Secure] <hieuthu124> fly
+[04:58:39] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[04:59:20] [Async Chat Thread - #15/INFO]: [Not Secure] <hieuthu124> em quen =)
+[04:59:31] [Server thread/INFO]: [Essentials] CONSOLE issued server command: /kick hieuthu124 fly
+[04:59:31] [Server thread/INFO]: [Essentials] Player Console kicked hieuthu124 for fly.
+[04:59:32] [nioEventLoopGroup-2-4/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to minecraft server
+[04:59:32] [Server thread/INFO]: hieuthu124 lost connection: fly
+[04:59:32] [Server thread/INFO]: hieuthu124 left the game
+[04:59:38] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=113.172.117.77:63972, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 109, -109, -71, -35, -26, 60, -14, 113, -84, 117, 77, -7, -28, 37, 31, 1, -107, -85, 8, 106, -122, -119, -70, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, 107, 111, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 11, 0, 39, 38, 0, -120, 6, 31, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 46, 60, -14, 2, 12, -3, 113, -56, -1, -108, -34, 108, 66, -21, -17, 107, -109, 19, 46, -37], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[04:59:38] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[04:59:38] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[04:59:38] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[04:59:38] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[04:59:38] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[04:59:38] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[04:59:38] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[04:59:38] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /113.172.117.77:63972
+[04:59:38] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[04:59:39] [User Authenticator #8/INFO]: UUID of player hieuthu124 is f03e2f93-11c8-3970-a224-ad0c6238d0b3
+[04:59:39] [nioEventLoopGroup-2-1/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to tunnel
+[04:59:39] [Server thread/INFO]: hieuthu124 (/113.172.117.77:63972) lost connection: Disconnected
+[04:59:40] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=113.172.117.77:63979, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 108, -109, -71, -35, -26, 60, -14, 113, -84, 117, 77, -7, -21, -11, -122, -128, 33, -85, 8, 106, -122, -119, -68, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, -118, -4, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 8, 0, 38, 37, 0, -120, 6, 30, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, -18, 27, 111, -102, -21, 105, 16, 119, 24, -38, -92, 28, 121, 41, -76, 124], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[04:59:40] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[04:59:40] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[04:59:40] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[04:59:40] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[04:59:40] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[04:59:40] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[04:59:40] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[04:59:40] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /113.172.117.77:63979
+[04:59:40] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[04:59:41] [nioEventLoopGroup-2-3/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to tunnel
+[04:59:51] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=113.172.117.77:63996, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 108, -109, -71, -35, -26, 60, -14, 113, -84, 117, 77, -7, -4, 47, 86, -128, -109, -85, 8, 106, -122, -119, -57, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, -19, 110, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 17, 0, 38, 37, 0, -120, 6, 30, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, 47, 123, 28, -5, 28, 119, -5, 112, -56, -44, 27, -61, -87, 69, 15, 71], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[04:59:51] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[04:59:51] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[04:59:51] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[04:59:51] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[04:59:51] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[04:59:51] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[04:59:51] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[04:59:51] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /113.172.117.77:63996
+[04:59:51] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[04:59:52] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=113.172.117.77:64000, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 109, -109, -71, -35, -26, 60, -14, 113, -84, 117, 77, -6, 0, -102, -64, -2, -77, -85, 8, 106, -122, -119, -56, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, 100, -115, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 6, 0, 39, 38, 0, -120, 6, 31, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 46, 60, -14, 2, 66, -6, 38, -57, -84, -103, 100, -24, 115, -51, 14, -39, 105, 52, -85, -76], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[04:59:52] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[04:59:52] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[04:59:52] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[04:59:52] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[04:59:52] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[04:59:52] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[04:59:52] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[04:59:52] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /113.172.117.77:64000
+[04:59:52] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[04:59:53] [User Authenticator #9/INFO]: UUID of player hieuthu124 is f03e2f93-11c8-3970-a224-ad0c6238d0b3
+[04:59:54] [Server thread/INFO]: hieuthu124 joined the game
+[04:59:54] [Server thread/INFO]: hieuthu124[/113.172.117.77:64000] logged in with entity id 25795 at ([minecraft:overworld]70.27524748473807, 71.0, 1114.1540226645595)
+[05:00:00] [Async Chat Thread - #15/INFO]: [Not Secure] <hieuthu124> anh loki keu
+[05:00:02] [Async Chat Thread - #15/INFO]: [Not Secure] <hieuthu124> chu bo
+[05:00:12] [Async Chat Thread - #15/INFO]: [Not Secure] <hieuthu124> anh loki anh nho nha =((
+[05:00:26] [Server thread/WARN]: hieuthu124 moved too quickly! 3.902673847791988,0.41290928041701136,-14.223532491699416
+[05:00:32] [Server thread/INFO]: [Not Secure] [Server] laosay láo
+[05:00:33] [Server thread/INFO]: [Thành viên] binbeo was shot by Skeleton
+[05:00:42] [Async Chat Thread - #15/INFO]: [Not Secure] <hieuthu124> anh loki keu mak
+[05:01:15] [Server thread/INFO]: [Not Secure] [Server] lao
+[05:01:39] [Server thread/INFO]: [Not Secure] [Server] moi them anti cheat day
+[05:01:47] [Async Chat Thread - #15/INFO]: [Not Secure] <hieuthu124> them chx
+[05:02:03] [Async Chat Thread - #15/INFO]: [GriefPrevention] Muted repeat message.
+[05:02:03] [Async Chat Thread - #15/INFO]: [Not Secure] <hieuthu124> them chx
+[05:02:40] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[05:04:19] [Server thread/INFO]: [Thành viên] hieuthu124 has made the advancement [Cover Me with Diamonds]
+[05:04:37] [Server thread/INFO]: hieuthu124 issued server command: /tpa loki
+[05:05:36] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=116.98.245.104:21426, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 109, -109, -71, -35, -26, 60, -14, 116, 98, -11, 104, 83, -78, 122, 111, 117, 32, -85, 8, 106, -122, -117, 32, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, -125, -6, -85, 8, 0, 0, 0, 0, 18, 0, 0, 0, 0, 0, 0, 0, 1, 0, 4, 0, 39, 38, 0, -120, 6, 31, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 46, 60, -14, 2, -98, -24, 43, -3, 72, 63, 12, 33, -24, -62, 90, 95, 54, -12, 113, 78], tunnelServerId=0, tunnelId=4536066, dataCenterId=18, portOffset=0}
+[05:05:36] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[05:05:36] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[05:05:36] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[05:05:36] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[05:05:36] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[05:05:36] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[05:05:36] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[05:05:36] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /116.98.245.104:21426
+[05:05:36] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[05:05:36] [User Authenticator #10/INFO]: UUID of player lauracafe is e1d71e5b-7f2d-3e87-ae28-0bab066991a3
+[05:05:36] [Server thread/INFO]: lauracafe joined the game
+[05:05:36] [Server thread/INFO]: lauracafe[/116.98.245.104:21426] logged in with entity id 29407 at ([minecraft:overworld]-418.4092134996256, -52.0, 1293.8708681463822)
+[05:05:53] [Async Chat Thread - #18/INFO]: [Not Secure] <hieuthu124> e laura
+[05:05:57] [Async Chat Thread - #18/INFO]: [Not Secure] <lauracafe> ha
+[05:06:00] [Async Chat Thread - #18/INFO]: [Not Secure] <hieuthu124> kiem dum obsidian dc ko
+[05:06:08] [Server thread/INFO]: [Thành viên] lauracafe has made the advancement [Ice Bucket Challenge]
+[05:06:08] [Async Chat Thread - #18/INFO]: [Not Secure] <hieuthu124> echan set vs xuong dia nguc
+[05:06:13] [Async Chat Thread - #18/INFO]: [Not Secure] <lauracafe> uk
+[05:06:22] [Async Chat Thread - #18/INFO]: [Not Secure] <hieuthu124> len set nether kill anh loki =)
+[05:06:36] [Async Chat Thread - #18/INFO]: [Not Secure] <hieuthu124> em troll thoi
+[05:06:42] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[05:07:23] [Server thread/WARN]: Oak Boat (vehicle of binbeo) moved wrongly! 0.2909354849812189
+[05:07:23] [Server thread/WARN]: Oak Boat (vehicle of binbeo) moved wrongly! 0.3993729518116993
+[05:07:23] [Server thread/WARN]: Oak Boat (vehicle of binbeo) moved wrongly! 0.5322940054084029
+[05:07:23] [Server thread/WARN]: Oak Boat (vehicle of binbeo) moved wrongly! 0.6883722550792299
+[05:07:47] [Server thread/INFO]: [Essentials] CONSOLE issued server command: /kick hieuthu124 fly boat
+[05:07:47] [Server thread/INFO]: [Essentials] Player Console kicked hieuthu124 for fly boat.
+[05:07:47] [nioEventLoopGroup-2-4/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to minecraft server
+[05:07:47] [nioEventLoopGroup-2-4/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to minecraft server
+[05:07:47] [Server thread/INFO]: hieuthu124 lost connection: fly boat
+[05:07:47] [Server thread/INFO]: hieuthu124 left the game
+[05:08:10] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=113.172.117.77:64069, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 109, -109, -71, -35, -26, 60, -14, 113, -84, 117, 77, -6, 69, -82, 42, -37, -43, -85, 8, 106, -122, -117, -70, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, -92, -81, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 2, 0, 39, 38, 0, -120, 6, 31, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 46, 60, -14, 2, 17, 15, -116, -119, -120, -64, 101, 95, -121, -11, 116, -11, -5, 66, 34, 29], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[05:08:10] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[05:08:10] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[05:08:10] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[05:08:10] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[05:08:10] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[05:08:10] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[05:08:10] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[05:08:10] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /113.172.117.77:64069
+[05:08:10] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[05:08:11] [User Authenticator #11/INFO]: UUID of player hieuthu124 is f03e2f93-11c8-3970-a224-ad0c6238d0b3
+[05:08:12] [Server thread/INFO]: hieuthu124 joined the game
+[05:08:12] [Server thread/INFO]: hieuthu124[/113.172.117.77:64069] logged in with entity id 30793 at ([minecraft:overworld]59.331267574950004, -41.0, 1092.3220265754956)
+[05:08:38] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:25565, peerAddr=116.99.252.124:6523, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 108, -109, -71, -35, -26, 99, -35, 116, 99, -4, 124, 25, 123, 62, -4, -41, -71, -85, 8, 106, -122, -117, -42, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, -108, -108, -85, 8, 0, 0, 0, 0, 18, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 38, 37, 0, -120, 6, 30, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, 103, 17, -24, 9, 57, 7, -61, -73, -1, 21, -108, 1, -32, 112, 48, 45], tunnelServerId=0, tunnelId=4536066, dataCenterId=18, portOffset=0}
+[05:08:38] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[05:08:38] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[05:08:38] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[05:08:38] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[05:08:38] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[05:08:38] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[05:08:38] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[05:08:38] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /116.99.252.124:6523
+[05:08:38] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[05:08:39] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:25565, peerAddr=116.99.252.124:6975, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 108, -109, -71, -35, -26, 99, -35, 116, 99, -4, 124, 27, 63, -121, -60, 45, -110, -85, 8, 106, -122, -117, -41, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, 81, 109, -85, 8, 0, 0, 0, 0, 18, 0, 0, 0, 0, 0, 0, 0, 1, 0, 4, 0, 38, 37, 0, -120, 6, 30, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 2, -77, 17, 44, -114, -31, -104, -24, 30, -11, 0, 111, 36, -2, 52, -63, 33], tunnelServerId=0, tunnelId=4536066, dataCenterId=18, portOffset=0}
+[05:08:39] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[05:08:39] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[05:08:39] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[05:08:39] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[05:08:39] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[05:08:39] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[05:08:39] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[05:08:39] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /116.99.252.124:6975
+[05:08:39] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[05:08:39] [User Authenticator #12/INFO]: UUID of player llllllllllllllll is eced3d28-0d88-398f-bcca-3cf0c3b421ca
+[05:08:40] [Server thread/INFO]: llllllllllllllll joined the game
+[05:08:40] [Server thread/INFO]: llllllllllllllll[/116.99.252.124:6975] logged in with entity id 31364 at ([minecraft:overworld]188.5, 67.0, -10.5)
+[05:08:53] [Async Chat Thread - #20/INFO]: [GriefPrevention] Muted pre-movement chat.
+[05:08:53] [Async Chat Thread - #20/INFO]: [Not Secure] <llllllllllllllll> chao mn
+[05:09:45] [Async Chat Thread - #20/INFO]: [Not Secure] <llllllllllllllll> mn oi
+[05:10:31] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=123.18.242.42:64212, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 108, -109, -71, -35, -26, 60, -14, 123, 18, -14, 42, -6, -44, 80, 86, 36, 98, -85, 8, 106, -122, -116, 71, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, 107, 61, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 16, 0, 38, 37, 0, -120, 6, 30, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, 88, -20, -17, -117, 73, 62, 6, 79, 116, 102, -100, -104, 117, -111, 63, 110], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[05:10:31] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[05:10:31] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[05:10:31] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[05:10:31] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[05:10:31] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[05:10:31] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[05:10:31] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[05:10:31] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /123.18.242.42:64212
+[05:10:31] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[05:10:32] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=123.18.242.42:64216, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 109, -109, -71, -35, -26, 60, -14, 123, 18, -14, 42, -6, -40, -93, 3, 118, 124, -85, 8, 106, -122, -116, 72, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, 17, 86, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 7, 0, 39, 38, 0, -120, 6, 31, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 46, 60, -14, 2, -122, 63, 107, 55, -5, -74, -100, -35, -61, -81, 101, -99, 117, -7, -127, -6], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[05:10:32] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[05:10:32] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[05:10:32] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[05:10:32] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[05:10:32] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[05:10:32] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[05:10:32] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[05:10:32] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /123.18.242.42:64216
+[05:10:32] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[05:10:32] [User Authenticator #13/INFO]: UUID of player trumheocon2 is 49535473-cbf4-315b-b9f6-422601dc7a2b
+[05:10:33] [Server thread/INFO]: trumheocon2 joined the game
+[05:10:33] [Server thread/INFO]: trumheocon2[/123.18.242.42:64216] logged in with entity id 33573 at ([minecraft:overworld]-583.0426933272277, 68.7140193268736, 1271.5657868221667)
+[05:10:37] [Async Chat Thread - #20/INFO]: [Not Secure] <hieuthu124> anh loki ch oem qua cai sap die r
+[05:10:44] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[05:10:45] [Server thread/INFO]: trumheocon2 issued server command: /tp loki
+[05:10:47] [Server thread/INFO]: loki issued server command: /tpaccept
+[05:10:51] [Server thread/INFO]: hieuthu124 issued server command: /tpa loki
+[05:10:57] [Server thread/INFO]: loki issued server command: /tpaccept
+[05:11:04] [Server thread/INFO]: trumheocon2 issued server command: /lp user llllllllllllllll parent set member
+[05:11:04] [luckperms-command-executor/INFO]: [LP] LOG > (trumheocon2) [U] (llllllllllllllll)
+[05:11:04] [luckperms-command-executor/INFO]: [LP] LOG > parent set member
+[05:11:26] [Async Chat Thread - #20/INFO]: [Not Secure] <llllllllllllllll> anh loc oi
+[05:11:39] [Async Chat Thread - #20/INFO]: [Not Secure] <loki> ha
+[05:11:46] [Async Chat Thread - #20/INFO]: [Not Secure] <llllllllllllllll> anh dau r
+[05:11:50] [Async Chat Thread - #20/INFO]: [Not Secure] <trumheocon2> dung co fly nha
+[05:11:54] [Async Chat Thread - #20/INFO]: [Not Secure] <trumheocon2> xem het day
+[05:11:58] [Server thread/INFO]: [Thành viên] binbeo has made the advancement [Cover Me with Diamonds]
+[05:12:00] [nioEventLoopGroup-2-3/WARN]: [io.netty.channel.DefaultChannelPipeline] An exceptionCaught() event was fired, and it reached at the tail of the pipeline. It usually means the last handler in the pipeline did not handle the exception.
+java.io.IOException: Connection timed out
+	at java.base/sun.nio.ch.SocketDispatcher.read0(Native Method) ~[?:?]
+	at java.base/sun.nio.ch.SocketDispatcher.read(SocketDispatcher.java:48) ~[?:?]
+	at java.base/sun.nio.ch.IOUtil.readIntoNativeBuffer(IOUtil.java:341) ~[?:?]
+	at java.base/sun.nio.ch.IOUtil.read(IOUtil.java:295) ~[?:?]
+	at java.base/sun.nio.ch.IOUtil.read(IOUtil.java:270) ~[?:?]
+	at java.base/sun.nio.ch.SocketChannelImpl.implRead(SocketChannelImpl.java:422) ~[?:?]
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:489) ~[?:?]
+	at io.netty.buffer.AdaptivePoolingAllocator$AdaptiveByteBuf.setBytes(AdaptivePoolingAllocator.java:2018) ~[netty-buffer-4.2.15.Final.jar:4.2.15.Final]
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1139) ~[netty-buffer-4.2.15.Final.jar:4.2.15.Final]
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:350) ~[netty-transport-4.2.15.Final.jar:4.2.15.Final]
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:161) ~[netty-transport-4.2.15.Final.jar:4.2.15.Final]
+	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.handle(AbstractNioChannel.java:445) ~[netty-transport-4.2.15.Final.jar:4.2.15.Final]
+	at io.netty.channel.nio.NioIoHandler$DefaultNioRegistration.handle(NioIoHandler.java:388) ~[netty-transport-4.2.15.Final.jar:4.2.15.Final]
+	at io.netty.channel.nio.NioIoHandler.processSelectedKey(NioIoHandler.java:596) ~[netty-transport-4.2.15.Final.jar:4.2.15.Final]
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeysPlain(NioIoHandler.java:541) ~[netty-transport-4.2.15.Final.jar:4.2.15.Final]
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeys(NioIoHandler.java:514) ~[netty-transport-4.2.15.Final.jar:4.2.15.Final]
+	at io.netty.channel.nio.NioIoHandler.run(NioIoHandler.java:484) ~[netty-transport-4.2.15.Final.jar:4.2.15.Final]
+	at io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225) ~[netty-transport-4.2.15.Final.jar:4.2.15.Final]
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196) ~[netty-transport-4.2.15.Final.jar:4.2.15.Final]
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1195) ~[netty-common-4.2.15.Final.jar:4.2.15.Final]
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74) ~[netty-common-4.2.15.Final.jar:4.2.15.Final]
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30) ~[netty-common-4.2.15.Final.jar:4.2.15.Final]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
+[05:12:02] [Async Chat Thread - #20/INFO]: [Not Secure] <hieuthu124> loc keu fly mak
+[05:12:03] [Async Chat Thread - #20/INFO]: [Not Secure] <loki> dg o dau ko bt nx
+[05:12:04] [Async Chat Thread - #20/INFO]: [Not Secure] <llllllllllllllll> ko sao
+[05:12:05] [Async Chat Thread - #20/INFO]: [Not Secure] <trumheocon2> tren may bao fly go
+[05:12:11] [Async Chat Thread - #20/INFO]: [Not Secure] <llllllllllllllll> hack ti lay kc
+[05:12:11] [Async Chat Thread - #20/INFO]: [Not Secure] <hieuthu124> fly go
+[05:12:16] [Async Chat Thread - #20/INFO]: [Not Secure] <trumheocon2> no
+[05:12:17] [Server thread/INFO]: [[Owner] trumheocon2: Set own game mode to Creative Mode]
+[05:12:26] [Server thread/INFO]: [[Owner] trumheocon2: Set own game mode to Spectator Mode]
+[05:12:29] [Async Chat Thread - #20/INFO]: [Not Secure] <hieuthu124> chiu ko fly cx bao
+[05:12:30] [Server thread/INFO]: [[Owner] trumheocon2: Set own game mode to Creative Mode]
+[05:12:32] [Server thread/INFO]: [[Owner] trumheocon2: Set own game mode to Spectator Mode]
+[05:12:53] [Server thread/INFO]: [Thành viên] lauracafe was slain by Zombie
+[05:12:58] [Async Chat Thread - #20/INFO]: [Not Secure] <hieuthu124> laura cho qua
+[05:13:00] [Server thread/INFO]: [[Owner] trumheocon2: Set own game mode to Creative Mode]
+[05:13:02] [Server thread/INFO]: hieuthu124 issued server command: /tpa lauracafe
+[05:13:04] [Server thread/INFO]: [[Owner] trumheocon2: Set own game mode to Spectator Mode]
+[05:13:05] [Server thread/INFO]: lauracafe issued server command: /tpa hieuthu124
+[05:13:12] [Server thread/INFO]: hieuthu124 issued server command: /tpaccept
+[05:13:19] [Async Chat Thread - #20/INFO]: [Not Secure] <hieuthu124> di vs toi
+[05:13:21] [Async Chat Thread - #20/INFO]: [Not Secure] <lauracafe> ko o duoi hang a
+[05:13:29] [Async Chat Thread - #20/INFO]: [Not Secure] <llllllllllllllll> hieu oi
+[05:13:33] [Server thread/INFO]: [Thành viên] lauracafe has made the advancement [Cover Me with Diamonds]
+[05:13:38] [Async Chat Thread - #20/INFO]: [Not Secure] <llllllllllllllll> dau roi hieu
+[05:13:47] [Server thread/INFO]: trumheocon2 issued server command: /summon minecraft:zombie
+[05:13:47] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Zombie]
+[05:14:02] [Async Chat Thread - #20/INFO]: [Not Secure] <hieuthu124> che kiem vs cup di laura
+[05:14:06] [Server thread/INFO]: trumheocon2 issued server command: /summon minecraft:skeleton
+[05:14:06] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Skeleton]
+[05:14:09] [Async Chat Thread - #20/INFO]: [Not Secure] <llllllllllllllll> toi la fake day k12 nha
+[05:14:12] [Server thread/INFO]: trumheocon2 issued server command: /summon minecraft:skeleton
+[05:14:12] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Skeleton]
+[05:14:13] [Server thread/INFO]: trumheocon2 issued server command: /summon minecraft:skeleton
+[05:14:13] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Skeleton]
+[05:14:14] [Server thread/INFO]: trumheocon2 issued server command: /summon minecraft:skeleton
+[05:14:14] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Skeleton]
+[05:14:14] [Async Chat Thread - #20/INFO]: [Not Secure] <hieuthu124> bt r
+[05:14:22] [Async Chat Thread - #20/INFO]: [Not Secure] <lauracafe> go
+[05:14:22] [Async Chat Thread - #20/INFO]: [Not Secure] <hieuthu124> keu og loc a =) dang di chill
+[05:14:22] [Server thread/INFO]: trumheocon2 issued server command: /summon minecraft:skeleton
+[05:14:22] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Skeleton]
+[05:14:23] [Server thread/INFO]: trumheocon2 issued server command: /summon minecraft:skeleton
+[05:14:23] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Skeleton]
+[05:14:24] [Server thread/INFO]: trumheocon2 issued server command: /summon minecraft:skeleton
+[05:14:24] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Skeleton]
+[05:14:24] [Server thread/INFO]: trumheocon2 issued server command: /summon minecraft:skeleton
+[05:14:24] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Skeleton]
+[05:14:24] [Async Chat Thread - #20/INFO]: [Not Secure] <llllllllllllllll> ok
+[05:14:25] [Server thread/INFO]: trumheocon2 issued server command: /summon minecraft:skeleton
+[05:14:25] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Skeleton]
+[05:14:32] [Server thread/INFO]: trumheocon2 issued server command: /summon minecraft:skeleton
+[05:14:32] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Skeleton]
+[05:14:34] [Async Chat Thread - #20/INFO]: [Not Secure] <hieuthu124> xuong ha laura
+[05:14:34] [Server thread/INFO]: trumheocon2 issued server command: /summon minecraft:skeleton
+[05:14:34] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Skeleton]
+[05:14:35] [Server thread/INFO]: trumheocon2 issued server command: /summon minecraft:skeleton
+[05:14:35] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Skeleton]
+[05:14:36] [Server thread/INFO]: trumheocon2 issued server command: /summon minecraft:skeleton
+[05:14:36] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Skeleton]
+[05:14:38] [nioEventLoopGroup-2-3/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to tunnel
+[05:14:38] [Server thread/INFO]: loki lost connection: Disconnected
+[05:14:38] [Server thread/INFO]: [Loki] loki left the game
+[05:14:39] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=14.186.157.106:53309, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 108, -109, -71, -35, -26, 60, -14, 14, -70, -99, 106, -48, 61, 58, 84, 73, 78, -85, 8, 106, -122, -115, 63, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, -16, 41, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 4, 0, 38, 37, 0, -120, 6, 30, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, 122, 30, -1, -71, 1, 122, -54, -14, -79, -45, -95, -119, -79, -119, -61, -88], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[05:14:39] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[05:14:39] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[05:14:39] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[05:14:39] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[05:14:39] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[05:14:39] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[05:14:39] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[05:14:39] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /14.186.157.106:53309
+[05:14:39] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[05:14:40] [nioEventLoopGroup-2-1/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to tunnel
+[05:14:45] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[05:14:47] [Server thread/INFO]: [Thành viên] llllllllllllllll has made the advancement [Stone Age]
+[05:14:56] [Server thread/INFO]: hieuthu124 issued server command: /i kiem them kc
+[05:14:56] [Server thread/INFO]: [Essentials] hieuthu124 was denied access to command.
+[05:14:58] [Server thread/INFO]: [Thành viên] hieuthu124 has made the advancement [Ice Bucket Challenge]
+[05:15:01] [Server thread/INFO]: [Thành viên] llllllllllllllll has made the advancement [Getting an Upgrade]
+[05:15:01] [Async Chat Thread - #20/INFO]: [Not Secure] <hieuthu124> adu ghe z
+[05:15:07] [Async Chat Thread - #20/INFO]: [Not Secure] <lauracafe> dua toi
+[05:15:09] [Server thread/INFO]: [[Owner] trumheocon2: Set own game mode to Creative Mode]
+[05:15:16] [Async Chat Thread - #20/INFO]: [Not Secure] <hieuthu124> e di kiem mia vs da bo
+[05:15:20] [Server thread/INFO]: [[Owner] trumheocon2: Set own game mode to Spectator Mode]
+[05:15:41] [Async Chat Thread - #20/INFO]: [Not Secure] <llllllllllllllll> thay toi tren thanh kn ko
+[05:15:50] [Async Chat Thread - #20/INFO]: [Not Secure] <hieuthu124> lm ban echan trc r lm sach sao
+[05:15:56] [Async Chat Thread - #20/INFO]: [Not Secure] <hieuthu124> di tep
+[05:16:06] [Async Chat Thread - #20/INFO]: [Not Secure] <lauracafe> kiem da di toi lm cho
+[05:16:11] [Async Chat Thread - #21/INFO]: [Not Secure] <hieuthu124> ok
+[05:16:14] [Async Chat Thread - #21/INFO]: [Not Secure] <hieuthu124> ob nek
+[05:16:21] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=14.186.157.106:61716, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 108, -109, -71, -35, -26, 60, -14, 14, -70, -99, 106, -15, 20, 23, -46, 71, 43, -85, 8, 106, -122, -115, -91, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, 86, 6, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 8, 0, 38, 37, 0, -120, 6, 30, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, -40, 75, -55, -14, 109, -52, -118, -33, 0, -53, 65, -46, 72, -80, 107, -91], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[05:16:21] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[05:16:21] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[05:16:21] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[05:16:21] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[05:16:21] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[05:16:21] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[05:16:21] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[05:16:21] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /14.186.157.106:61716
+[05:16:21] [Netty Epoll IO #2/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[05:16:23] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=14.186.157.106:61719, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 109, -109, -71, -35, -26, 60, -14, 14, -70, -99, 106, -15, 23, -39, -34, 12, -70, -85, 8, 106, -122, -115, -89, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, 106, -108, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 17, 0, 39, 38, 0, -120, 6, 31, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 46, 60, -14, 2, -105, 83, 0, 71, -21, -61, 72, 110, -48, -109, -50, 27, -64, -106, -107, 91], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[05:16:23] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[05:16:23] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[05:16:23] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[05:16:23] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[05:16:23] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[05:16:23] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[05:16:23] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[05:16:23] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /14.186.157.106:61719
+[05:16:23] [Netty Epoll IO #3/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[05:16:24] [User Authenticator #14/INFO]: UUID of player loki is 83691f3c-9a80-3aa2-bc40-9b28f16b138c
+[05:16:25] [Server thread/INFO]: loki joined the game
+[05:16:25] [Server thread/INFO]: loki[/14.186.157.106:61719] logged in with entity id 36144 at ([minecraft:overworld]-1256.3764994336998, 1.0, 1064.3367475797415)
+[05:16:39] [Async Chat Thread - #21/INFO]: [Not Secure] <llllllllllllllll> van dang xem live loc :)
+[05:17:42] [Async Chat Thread - #22/INFO]: [Not Secure] <hieuthu124> cs mia r nha laura 10 mia
+[05:17:49] [Async Chat Thread - #22/INFO]: [Not Secure] <lauracafe> ok
+[05:17:54] [Async Chat Thread - #22/INFO]: [Not Secure] <hieuthu124> 15 r
+[05:18:13] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run summon minecraft:skeleton
+[05:18:13] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Skeleton]
+[05:18:30] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run summon minecraft:zombie
+[05:18:30] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Zombie]
+[05:18:47] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[05:18:58] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run summon minecraft:arrow
+[05:18:58] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Arrow]
+[05:19:07] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> e cs lang ko laura
+[05:19:13] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run summon minecraft:arrow ~ 1 ~
+[05:19:13] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Arrow]
+[05:19:13] [Async Chat Thread - #24/INFO]: [Not Secure] <lauracafe> ko
+[05:19:15] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> di trong them mia
+[05:19:16] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run summon minecraft:arrow ~ 1 ~
+[05:19:16] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Arrow]
+[05:19:19] [Async Chat Thread - #24/INFO]: [Not Secure] <lauracafe> ok
+[05:19:20] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run summon minecraft:arrow ~ 1 ~
+[05:19:20] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Arrow]
+[05:19:27] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run summon minecraft:arrow ~ 1 ~
+[05:19:27] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Arrow]
+[05:19:30] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run summon minecraft:arrow
+[05:19:30] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Arrow]
+[05:19:31] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run summon minecraft:arrow
+[05:19:31] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Arrow]
+[05:19:38] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> lm ba echan di
+[05:19:39] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run summon minecraft:arrow
+[05:19:39] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Arrow]
+[05:19:41] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run summon minecraft:arrow
+[05:19:41] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Arrow]
+[05:19:43] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run summon minecraft:arrow
+[05:19:43] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Arrow]
+[05:19:45] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> nhiu day mia du lm cuon sach
+[05:19:50] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run summon minecraft:arrow
+[05:19:50] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Arrow]
+[05:19:52] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> 1 vien kc tho idung ko
+[05:19:58] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run summon minecraft:arrow ~ 1 ~
+[05:19:58] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Arrow]
+[05:20:04] [Async Chat Thread - #24/INFO]: [Not Secure] <trumheocon2> :>
+[05:20:12] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run summon minecraft:arrow ~ 1 ~
+[05:20:12] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Arrow]
+[05:20:20] [Async Chat Thread - #24/INFO]: [Not Secure] <trumheocon2> troll do
+[05:20:30] [Async Chat Thread - #24/INFO]: [Not Secure] <lauracafe> 2 kc
+[05:20:33] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> oi vcc
+[05:20:36] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> doi xiu
+[05:20:36] [Async Chat Thread - #24/INFO]: [Not Secure] <trumheocon2> troll do
+[05:20:40] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run summon minecraft:arrow ~ 1 ~
+[05:20:40] [Server thread/INFO]: [[Owner] trumheocon2: Summoned new Arrow]
+[05:20:42] [Async Chat Thread - #24/INFO]: [Not Secure] <lauracafe> toi co
+[05:20:44] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> j
+[05:20:46] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> ak ok
+[05:20:48] [Async Chat Thread - #24/INFO]: [Not Secure] <trumheocon2> o
+[05:20:50] [Async Chat Thread - #24/INFO]: [Not Secure] <trumheocon2> k
+[05:21:00] [Async Chat Thread - #24/INFO]: [Not Secure] <lauracafe> ob dau
+[05:21:10] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> day
+[05:21:23] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run fill ~ -1 ~ ~ -1 ~ minecraft:diamond_ore
+[05:21:23] [Server thread/INFO]: [[Owner] trumheocon2: Successfully filled 1 block(s)]
+[05:21:29] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run fill ~ -1 ~ ~ -1 ~ minecraft:diamond_ore
+[05:21:29] [Server thread/INFO]: [[Owner] trumheocon2: Successfully filled 1 block(s)]
+[05:21:33] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run fill ~ -1 ~ ~ -1 ~ minecraft:diamond_ore
+[05:21:33] [Server thread/INFO]: [[Owner] trumheocon2: Successfully filled 1 block(s)]
+[05:21:38] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run fill ~ -1 ~ ~ -1 ~ minecraft:diamond_ore
+[05:21:38] [Server thread/INFO]: [[Owner] trumheocon2: Successfully filled 1 block(s)]
+[05:21:39] [Server thread/INFO]: [Thành viên] hieuthu124 has made the advancement [Enchanter]
+[05:21:42] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run fill ~ -1 ~ ~ -1 ~ minecraft:diamond_ore
+[05:21:42] [Server thread/INFO]: [[Owner] trumheocon2: Successfully filled 1 block(s)]
+[05:21:46] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run fill ~ -1 ~ ~ -1 ~ minecraft:diamond_ore
+[05:21:46] [Server thread/INFO]: [[Owner] trumheocon2: Successfully filled 1 block(s)]
+[05:21:49] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> thieu kinh nghiem
+[05:21:51] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run fill ~ -1 ~ ~ -1 ~ minecraft:diamond_ore
+[05:21:51] [Server thread/INFO]: [[Owner] trumheocon2: Successfully filled 1 block(s)]
+[05:21:52] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run fill ~ -1 ~ ~ -1 ~ minecraft:diamond_ore
+[05:21:52] [Server thread/INFO]: [[Owner] trumheocon2: Successfully filled 1 block(s)]
+[05:21:54] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> vs may cupn sach nx
+[05:21:54] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run fill ~ -1 ~ ~ -1 ~ minecraft:diamond_ore
+[05:21:54] [Server thread/INFO]: [[Owner] trumheocon2: Successfully filled 1 block(s)]
+[05:21:58] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> doi mia len di
+[05:22:03] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run fill ~ 1 ~ ~ 1 ~ minecraft:diamond_ore
+[05:22:03] [Server thread/INFO]: [[Owner] trumheocon2: Successfully filled 1 block(s)]
+[05:22:10] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> h lmj
+[05:22:10] [Server thread/INFO]: trumheocon2 issued server command: /execute at loki run fill ~ 1 ~ ~ 1 ~ minecraft:diamond_ore
+[05:22:10] [Server thread/INFO]: [[Owner] trumheocon2: Successfully filled 1 block(s)]
+[05:22:13] [Async Chat Thread - #24/INFO]: [Not Secure] <llllllllllllllll> ai lay het nguon thuc an r
+[05:22:19] [Async Chat Thread - #24/INFO]: [Not Secure] <lauracafe> tim da bo
+[05:22:21] [Server thread/INFO]: [[Owner] trumheocon2: Set own game mode to Creative Mode]
+[05:22:31] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> ok di nuoi bo ha =)
+[05:22:37] [Async Chat Thread - #24/INFO]: [Not Secure] <lauracafe> uk=))
+[05:22:39] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> og afk day de ko bi mat cho
+[05:22:42] [Server thread/INFO]: trumheocon2 issued server command: /effect give trumheocon2 minecraft:invisibility infinite 225
+[05:22:42] [Server thread/INFO]: [[Owner] trumheocon2: Applied effect Invisibility to [Owner] trumheocon2]
+[05:22:46] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> v mang di ht lun ha
+[05:22:47] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[05:22:55] [Async Chat Thread - #24/INFO]: [Not Secure] <lauracafe> di
+[05:23:16] [Async Chat Thread - #24/INFO]: [Not Secure] <llllllllllllllll> con 3 tim :(
+[05:23:19] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> len thuyen
+[05:23:22] [nioEventLoopGroup-2-1/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to tunnel
+[05:23:22] [Server thread/INFO]: binbeo lost connection: Disconnected
+[05:23:22] [Server thread/INFO]: [Thành viên] binbeo left the game
+[05:23:35] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> j z tr
+[05:23:37] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> =)
+[05:23:40] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> dui bien mak
+[05:23:41] [Server thread/INFO]: [Owner] trumheocon2 has made the advancement [Take Aim]
+[05:23:45] [Server thread/INFO]: [Loki] loki was shot by [Owner] trumheocon2
+[05:23:49] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> adu
+[05:23:50] [Async Chat Thread - #24/INFO]: [Not Secure] <trumheocon2> :>
+[05:23:59] [Server thread/INFO]: trumheocon2 issued server command: /tp loki trumheocon2
+[05:24:21] [Async Chat Thread - #24/INFO]: [Not Secure] <llllllllllllllll> chet mat do ko
+[05:24:24] [Async Chat Thread - #24/INFO]: [Not Secure] <lauracafe> ko
+[05:24:25] [Async Chat Thread - #24/INFO]: [Not Secure] <trumheocon2> ko
+[05:24:25] [Async Chat Thread - #24/INFO]: [GriefPrevention] Muted repeat message.
+[05:24:25] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> ko
+[05:24:31] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> lang nek
+[05:24:38] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> bi loot r =)
+[05:24:38] [Async Chat Thread - #24/INFO]: [Not Secure] <llllllllllllllll> ok
+[05:24:55] [Server thread/INFO]: [Loki] loki has made the advancement [Who Needs Rockets?]
+[05:24:56] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=118.71.92.159:28726, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 109, -109, -71, -35, -26, 60, -14, 118, 71, 92, -97, 112, 54, -26, -34, -55, 0, -85, 8, 106, -122, -113, -88, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, -44, -38, -85, 8, 0, 0, 0, 0, 36, 0, 0, 0, 0, 0, 0, 0, 2, 0, 2, 0, 39, 38, 0, -120, 6, 31, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 46, 60, -14, 2, -27, 45, 71, -87, 103, -67, 89, 120, -22, 27, 60, -4, 71, 41, -73, 41], tunnelServerId=0, tunnelId=4536066, dataCenterId=36, portOffset=0}
+[05:24:56] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[05:24:56] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[05:24:56] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[05:24:56] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[05:24:56] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[05:24:56] [nioEventLoopGroup-2-3/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[05:24:56] [nioEventLoopGroup-2-4/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[05:24:56] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /118.71.92.159:28726
+[05:24:56] [Netty Epoll IO #0/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[05:24:56] [User Authenticator #15/INFO]: UUID of player binbeo is adbd2856-6802-353d-a5ef-b1f1f9030da6
+[05:24:57] [Server thread/INFO]: binbeo joined the game
+[05:24:57] [Server thread/INFO]: binbeo[/118.71.92.159:28726] logged in with entity id 42482 at ([minecraft:overworld]-1402.1288932076782, 40.0, 927.3000000119209)
+[05:25:16] [Server thread/INFO]: [Owner] trumheocon2 has made the advancement [Monster Hunter]
+[05:25:22] [Server thread/INFO]: lauracafe issued server command: /
+[05:25:22] [Async Chat Thread - #24/INFO]: [Not Secure] <hieuthu124> h sao og
+[05:25:31] [Async Chat Thread - #25/INFO]: [Not Secure] <lauracafe> tim da boooo
+[05:25:33] [Server thread/INFO]: [Thành viên] llllllllllllllll was slain by Spider
+[05:25:38] [Server thread/INFO]: trumheocon2 issued server command: /tp loki trumheocon2
+[05:25:52] [Server thread/INFO]: [Thành viên] llllllllllllllll has made the advancement [Monster Hunter]
+[05:26:08] [Async Chat Thread - #25/INFO]: [Not Secure] <hieuthu124> lam quyennn -=)
+[05:26:32] [Async Chat Thread - #25/INFO]: [Not Secure] <hieuthu124> anh loki tp qua em di
+[05:26:36] [Async Chat Thread - #25/INFO]: [Not Secure] <lauracafe> chi toi di
+[05:26:38] [Async Chat Thread - #25/INFO]: [Not Secure] <hieuthu124> tp qua cai di
+[05:26:47] [Server thread/INFO]: loki issued server command: /tpa hieuhu124
+[05:26:49] [Async Chat Thread - #25/INFO]: [Not Secure] <lauracafe> qua dis nhan
+[05:26:50] [Thread-5/INFO]: [gg.playit.control.ChannelSetup] send keep alive
+[05:26:56] [Server thread/INFO]: hieuthu124 issued server command: /tpaccept
+[05:26:58] [nioEventLoopGroup-2-1/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to tunnel
+[05:26:58] [Server thread/INFO]: loki lost connection: Disconnected
+[05:26:58] [Server thread/INFO]: [Loki] loki left the game
+[05:26:59] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] got new client: NewClient{connectAddr=147.185.221.230:15602, peerAddr=14.186.157.106:58432, claimAddress=209.25.142.2:43784, claimToken=[44, 0, 108, -109, -71, -35, -26, 60, -14, 14, -70, -99, 106, -28, 64, 93, -6, -84, 13, -85, 8, 106, -122, -112, 35, 0, 0, 0, 0, 0, 9, -36, -71, 0, 0, 0, 0, 0, 102, 41, 88, 0, 0, 0, 0, 0, 69, 55, 2, -30, -24, -85, 8, 0, 0, 0, 0, 2, 0, 0, 0, 0, 0, 0, 0, 3, 0, 0, 0, 38, 37, 0, -120, 6, 30, 114, 101, 109, 105, 110, 100, 101, 100, 45, 99, 111, 110, 116, 105, 110, 117, 111, 117, 115, 46, 116, 117, 110, 46, 112, 108, 121, 46, 103, 103, 99, -35, 1, 90, 118, 106, -36, -22, 12, 96, -83, -105, -17, 112, -127, 67, 28, -10, 102], tunnelServerId=0, tunnelId=4536066, dataCenterId=2, portOffset=0}
+[05:26:59] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] starting tcp tunnel for client
+[05:26:59] [Thread-5/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] start connection to /209.25.142.2:43784 to claim client
+[05:26:59] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to tunnel server, sending claim token
+[05:26:59] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] claim token sent
+[05:26:59] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connection to tunnel server has been established
+[05:26:59] [nioEventLoopGroup-2-1/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connecting to minecraft server at localhost/127.0.0.1:25565
+[05:26:59] [nioEventLoopGroup-2-2/INFO]: [gg.playit.minecraft.PlayitTcpTunnel] connected to local minecraft server
+[05:26:59] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] parsed playit header, true client IP: /14.186.157.106:58432
+[05:26:59] [Netty Epoll IO #1/INFO]: [gg.playit.minecraft.PlayitHeaderDecoder] updated connection address on handler: packet_handler
+[05:27:00] [nioEventLoopGroup-2-1/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to tunnel
+[05:27:10] [Server thread/INFO]: trumheocon2 issued server command: /tp hieuthu124
+[05:27:27] [Async Chat Thread - #25/INFO]: [Not Secure] <hieuthu124> toi r do
+[05:27:31] [Async Chat Thread - #25/INFO]: [Not Secure] <hieuthu124> trumheocon toi r
+[05:28:19] [Server thread/INFO]: [[Owner] trumheocon2: Set own game mode to Spectator Mode]
+[05:28:28] [Server thread/INFO]: [Thành viên] lauracafe was slain by [Thành viên] hieuthu124
+[05:28:31] [Async Chat Thread - #25/INFO]: [Not Secure] <hieuthu124> au li shit
+[05:28:31] [Server thread/INFO]: [[Owner] trumheocon2: Set own game mode to Creative Mode]
+[05:28:36] [Server thread/INFO]: hieuthu124 issued server command: /tpa laura
+[05:28:36] [Server thread/INFO]: lauracafe issued server command: /tpa hieuthu124
+[05:28:40] [Async Chat Thread - #25/INFO]: [Not Secure] <lauracafe> duma
+[05:28:46] [Async Chat Thread - #25/INFO]: [Not Secure] <hieuthu124> dang bat cai kia
+[05:28:51] [Async Chat Thread - #25/INFO]: [Not Secure] <hieuthu124> sorry
+[05:28:52] [Server thread/INFO]: trumheocon2 issued server command: /tp lauracafe
+[05:29:02] [Server thread/INFO]: hieuthu124 issued server command: /tpaccept
+[05:29:07] [Server thread/INFO]: trumheocon2 issued server command: /tp hieuthu124
+[05:29:15] [Server thread/INFO]: [[Owner] trumheocon2: Set own game mode to Spectator Mode]
+[05:29:27] [Async Chat Thread - #25/INFO]: [Not Secure] <trumheocon2> afk day
+[05:29:30] [Server thread/INFO]: trumheocon2 issued server command: /afk
+[05:29:32] [Async Chat Thread - #25/INFO]: [Not Secure] <llllllllllllllll> ok
+[05:29:34] [Server thread/INFO]: hieuthu124 issued server command: /afk
+[05:29:34] [Server thread/INFO]: [Essentials] hieuthu124 was denied access to command.
+[05:29:41] [Async Chat Thread - #25/INFO]: [Not Secure] <lauracafe> di tim bo
+[05:29:49] [Async Chat Thread - #25/INFO]: [Not Secure] <hieuthu124> og di di tui an sang cai
+[05:30:13] [Async Chat Thread - #25/INFO]: [Not Secure] <trumheocon2> dong server 1p de bao tri
+[05:30:19] [nioEventLoopGroup-2-3/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to tunnel
+[05:30:19] [Server thread/INFO]: hieuthu124 lost connection: Disconnected
+[05:30:19] [Server thread/INFO]: [Thành viên] hieuthu124 left the game
+[05:30:22] [Async Chat Thread - #24/INFO]: [Not Secure] <llllllllllllllll> yo
+[05:30:25] [Server thread/INFO]: trumheocon2 issued server command: /stop
+[05:30:25] [Server thread/INFO]: [[Owner] trumheocon2: Stopping the server]
+[05:30:25] [Server thread/INFO]: Stopping server
+[05:30:25] [Server thread/INFO]: [GriefPrevention] Disabling GriefPrevention v16.18.7
+[05:30:25] [Server thread/INFO]: [GriefPrevention] GriefPrevention disabled.
+[05:30:25] [Server thread/INFO]: [Chunky] Disabling Chunky v1.5.3
+[05:30:25] [Server thread/INFO]: [Essentials] Disabling Essentials v2.22.1-dev+17-382de4f
+[05:30:25] [Server thread/INFO]: [Roster] Disabling Roster v1.0
+[05:30:25] [Server thread/INFO]: [Roster] Roster disabled.
+[05:30:25] [Server thread/INFO]: [playit-gg] Disabling playit-gg v0.2.0
+[05:30:25] [Server thread/INFO]: [ViaBackwards] Disabling ViaBackwards v5.11.0
+[05:30:25] [Server thread/INFO]: [LuckPerms] Disabling LuckPerms v5.5.77
+[05:30:25] [Server thread/INFO]: [PlaceholderAPI] Unregistered placeholder expansion luckperms
+[05:30:25] [Server thread/INFO]: [PlaceholderAPI] Reason: required plugin LuckPerms was disabled.
+[05:30:25] [Server thread/INFO]: [LuckPerms] Starting shutdown process...
+[05:30:25] [Server thread/INFO]: [LuckPerms] Closing storage...
+[05:30:25] [Server thread/INFO]: [LuckPerms] Goodbye!
+[05:30:25] [Server thread/INFO]: [PlaceholderAPI] Disabling PlaceholderAPI v2.12.3
+[05:30:25] [Server thread/INFO]: [ViaVersion] Disabling ViaVersion v5.11.0
+[05:30:25] [Server thread/INFO]: [ViaVersion] ViaVersion has been disabled; uninjected the platform and shut down the scheduler.
+[05:30:25] [Server thread/INFO]: Saving players
+[05:30:25] [Server thread/INFO]: lauracafe lost connection: Server closed
+[05:30:25] [nioEventLoopGroup-2-4/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to minecraft server
+[05:30:25] [Server thread/INFO]: lauracafe left the game
+[05:30:25] [Server thread/INFO]: llllllllllllllll lost connection: Server closed
+[05:30:25] [nioEventLoopGroup-2-2/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to minecraft server
+[05:30:25] [Server thread/INFO]: llllllllllllllll left the game
+[05:30:25] [Server thread/INFO]: trumheocon2 lost connection: Server closed
+[05:30:25] [Server thread/INFO]: trumheocon2 left the game
+[05:30:25] [Server thread/INFO]: binbeo lost connection: Server closed
+[05:30:25] [nioEventLoopGroup-2-4/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to minecraft server
+[05:30:25] [nioEventLoopGroup-2-4/WARN]: [gg.playit.minecraft.PlayitTcpTunnel] failed to send data to minecraft server
+[05:30:25] [Server thread/INFO]: binbeo left the game
+[05:30:25] [Server thread/INFO]: Saving worlds
+[05:30:25] [Server thread/INFO]: Saving chunks for level 'ServerLevel[sinhton]'/minecraft:overworld
+[05:30:25] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:overworld'
+[05:30:25] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:overworld'
+[05:30:25] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:overworld'
+[05:30:26] [Thread-5/INFO]: [gg.playit.minecraft.PlayitManager] control channel shutdown
+[05:30:28] [Server thread/INFO]: [ChunkHolderManager] Saved 1897 block chunks, 1403 entity chunks, 4 poi chunks in world 'minecraft:overworld' in 2.45s
+[05:30:28] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:overworld'
+[05:30:28] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:overworld'
+[05:30:28] [Server thread/INFO]: Saving chunks for level 'ServerLevel[sinhton]'/minecraft:the_nether
+[05:30:28] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_nether'
+[05:30:28] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_nether'
+[05:30:28] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_nether'
+[05:30:28] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_nether' in 0.00s
+[05:30:28] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_nether'
+[05:30:28] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_nether'
+[05:30:28] [Server thread/INFO]: Saving chunks for level 'ServerLevel[sinhton]'/minecraft:the_end
+[05:30:28] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'minecraft:the_end'
+[05:30:28] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'minecraft:the_end'
+[05:30:28] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'minecraft:the_end'
+[05:30:28] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'minecraft:the_end' in 0.00s
+[05:30:28] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'minecraft:the_end'
+[05:30:28] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'minecraft:the_end'
+[05:30:28] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[05:30:28] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[05:30:28] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[05:30:28] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[05:30:28] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[05:30:28] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[05:30:28] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[05:30:28] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...

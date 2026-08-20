@@ -1,0 +1,25 @@
+# Common messages
+no-permission: "{primary}[{plugin}] {error}У вас нет разрешения."
+reload-success: "{prefix}Конфигурация перезагружена."
+reload-failed: "{primary}[{plugin}] {error}Не удалось перезагрузить конфигурацию. {text}Проверьте консоль."
+player-not-found: "{primary}[{plugin}] {error}Игрок не найден."
+invalid-usage: "{primary}[{plugin}] {error}Неверное использование. {text}Попробуйте {highlight}{usage}{text}."
+unknown-command: "{primary}[{plugin}] {error}Неизвестная команда. {text}Используйте {highlight}/{command} help{text}."
+command-player-only: "{primary}[{plugin}] {error}Эту команду могут использовать только игроки."
+command-console-only: "{primary}[{plugin}] {error}Эту команду может использовать только консоль."
+feature-disabled: "{primary}[{plugin}] {warning}Эта функция отключена."
+
+# Help messages
+help-header: "{prefix}Команды:"
+help-help: "<click:suggest_command:'/roster help'>{text}/roster help</click> {highlight}- {text}Показывает эту справку."
+help-reload: "<click:suggest_command:'/roster reload'>{text}/roster reload</click> {highlight}- {text}Перезагружает конфигурацию."
+help-status: "<click:suggest_command:'/roster status'>{text}/roster status</click> {highlight}- {text}Показывает статус плагина."
+help-version: "<click:suggest_command:'/roster version'>{text}/roster version</click> {highlight}- {text}Показывает версию плагина."
+help-debug: "<click:suggest_command:'/roster debug '>{text}/roster debug <player></click> {highlight}- {text}Показывает отладочную информацию игрока."
+
+# Status
+status-header: "{prefix}Статус:"
+status-line: "{text}{key}: {highlight}{value}"
+
+# Version
+version-line: "{prefix}Версия: {highlight}{version}"

@@ -1,0 +1,34 @@
+# Roster Groups Configuration
+# Group formats and sorting priorities
+config-version: 1
+
+groups:
+  owner:
+    priority: 100
+    tab-prefix: '<bold><#FFD700>[Owner]</#FFD700></bold> '
+    nametag-prefix: '<bold><#FFD700>[Owner]</#FFD700></bold> '
+    nametag-color: '#FFD700'
+  
+  admin:
+    priority: 90
+    tab-prefix: '<bold><gradient:#ffcc55:#ffaa00>[Admin]</gradient></bold> '
+    nametag-prefix: '<bold><gradient:#ffcc55:#ffaa00>[Admin]</gradient></bold> '
+    nametag-color: '#ffbb33'
+  
+  limited:loki:
+    priority: 80
+    tab-prefix: '<bold><gradient:#ff5555:#ff9999>[Loki]</gradient></bold> '
+    nametag-prefix: '<bold><gradient:#ff5555:#ff9999>[Loki]</gradient></bold> '
+    nametag-color: '#ff7777'
+  
+  member:
+    priority: 50
+    tab-prefix: '<bold><gradient:#55ff55:#55aaff>[Thành viên]</gradient></bold> '
+    nametag-prefix: '<bold><gradient:#55ff55:#55aaff>[Thành viên]</gradient></bold> '
+    nametag-color: '#66cc88'
+  
+  default:
+    priority: 1
+    tab-prefix: ''
+    nametag-prefix: ''
+    nametag-color: '#ffffff'

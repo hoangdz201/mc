@@ -1,0 +1,25 @@
+# Common messages
+no-permission: "{primary}[{plugin}] {error}你没有权限。"
+reload-success: "{prefix}配置已重新加载。"
+reload-failed: "{primary}[{plugin}] {error}无法重新加载配置。{text}请检查控制台。"
+player-not-found: "{primary}[{plugin}] {error}未找到玩家。"
+invalid-usage: "{primary}[{plugin}] {error}用法无效。{text}请尝试 {highlight}{usage}{text}。"
+unknown-command: "{primary}[{plugin}] {error}未知命令。{text}使用 {highlight}/{command} help{text}。"
+command-player-only: "{primary}[{plugin}] {error}只有玩家可以使用此命令。"
+command-console-only: "{primary}[{plugin}] {error}只有控制台可以使用此命令。"
+feature-disabled: "{primary}[{plugin}] {warning}此功能已禁用。"
+
+# Help messages
+help-header: "{prefix}命令:"
+help-help: "<click:suggest_command:'/roster help'>{text}/roster help</click> {highlight}- {text}显示此帮助。"
+help-reload: "<click:suggest_command:'/roster reload'>{text}/roster reload</click> {highlight}- {text}重新加载配置。"
+help-status: "<click:suggest_command:'/roster status'>{text}/roster status</click> {highlight}- {text}显示插件状态。"
+help-version: "<click:suggest_command:'/roster version'>{text}/roster version</click> {highlight}- {text}显示插件版本。"
+help-debug: "<click:suggest_command:'/roster debug '>{text}/roster debug <player></click> {highlight}- {text}显示玩家调试信息。"
+
+# Status
+status-header: "{prefix}状态:"
+status-line: "{text}{key}: {highlight}{value}"
+
+# Version
+version-line: "{prefix}版本: {highlight}{version}"

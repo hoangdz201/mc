@@ -1,0 +1,41 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 123.18.242.42
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 1787203747090
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1787203825691
+  login: 1787202633962
+  kits:
+    tools: 1787199691211
+money: '0'
+last-account-name: trumheocon2
+lastlocation:
+  world: ce8516ed-430f-4e95-89d3-6ea0be770ca6
+  world-name: sinhton
+  x: 198.565507191684
+  y: 72.0
+  z: -19.642147313591312
+  yaw: 179.4160919189453
+  pitch: 13.58507251739502
+logoutlocation:
+  world: ce8516ed-430f-4e95-89d3-6ea0be770ca6
+  world-name: sinhton
+  x: -392.87264869290993
+  y: 84.23056957827906
+  z: 1410.4257938241306
+  yaw: -117.56707763671875
+  pitch: 25.76947784423828

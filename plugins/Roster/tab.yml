@@ -1,0 +1,22 @@
+# Roster TAB Configuration
+config-version: 1
+
+# Whether the TAB list header and footer overrides are enabled.
+enabled: true
+# The update interval in ticks. 20 ticks = 1 second.
+# It controls how often the header and footer animations/placeholders refresh.
+update-interval: 20
+
+# The content to display at the top of the TAB list. Supports MiniMessage format.
+header:
+- ''
+- ' <primary><bold>Roster Server</bold></primary> '
+- ' <secondary>Welcome back,</secondary> <accent><player></accent> '
+- ''
+
+# The content to display at the bottom of the TAB list. Supports MiniMessage format.
+footer:
+- ''
+- ' <#A7A7B2>Players Online:</#A7A7B2> <#F1F3F8><online_players></#F1F3F8> '
+- ' <muted>Ping:</muted> <success><ping>ms</success> '
+- ''

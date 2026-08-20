@@ -1,0 +1,39 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 14.186.157.106
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1787203618697
+  login: 1787202985094
+money: '0'
+last-account-name: loki
+logoutlocation:
+  world: ce8516ed-430f-4e95-89d3-6ea0be770ca6
+  world-name: sinhton
+  x: -1111.300000011921
+  y: -4.0
+  z: 932.4092141309475
+  yaw: -34.38018798828125
+  pitch: 8.778684616088867
+lastlocation:
+  world: ce8516ed-430f-4e95-89d3-6ea0be770ca6
+  world-name: sinhton
+  x: -1304.5
+  y: 71.0
+  z: 1052.5
+  yaw: -34.87260818481445
+  pitch: 1.971706748008728

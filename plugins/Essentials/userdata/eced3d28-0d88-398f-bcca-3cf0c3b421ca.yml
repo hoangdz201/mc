@@ -1,0 +1,31 @@
+teleportenabled: true
+teleportauto: false
+godmode: false
+flymode: false
+muted: false
+jailed: false
+ip-address: 116.99.252.124
+afk: false
+socialspy: false
+npc: false
+powertoolsenabled: true
+accepting-pay: true
+baltop-exempt: false
+timestamps:
+  lastteleport: 0
+  lastheal: 0
+  mute: 0
+  jail: 0
+  onlinejail: 0
+  logout: 1787203825696
+  login: 1787202520550
+money: '0'
+last-account-name: llllllllllllllll
+logoutlocation:
+  world: ce8516ed-430f-4e95-89d3-6ea0be770ca6
+  world-name: sinhton
+  x: 416.3781597385364
+  y: 56.0
+  z: -164.52123650694767
+  yaw: 62.23923873901367
+  pitch: 22.950042724609375

@@ -1,0 +1,17 @@
+# Roster Commands Configuration
+config-version: 1
+
+commands:
+  roster:
+    # Whether the main /roster command is enabled.
+    # Disabling this will completely unregister the command from the server.
+    enabled: true
+    # Alternative names for the command that players can use.
+    aliases:
+    - ros
+    # The primary permission node required to use this command.
+    permission: ''
+    # The usage syntax message shown if the command is used improperly.
+    usage: /roster <help|reload|status|debug>
+    # The short description shown in help menus.
+    description: Main command for the Roster plugin.

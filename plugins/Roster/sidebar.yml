@@ -1,0 +1,24 @@
+# Roster Sidebar Configuration
+config-version: 1
+
+enabled: true
+update-interval: 20
+
+layouts:
+  default:
+    title: <bold><gradient:#55ff55:#55aaff>SINH TỒN</gradient></bold>
+    
+    lines:
+    - ''
+    - <secondary>Người chơi:</secondary>
+    - ' <primary><player></primary>'
+    - ''
+    - <secondary>Rank:</secondary>
+    - ' <primary>%luckperms_prefix%</primary>'
+    - ''
+    - <secondary>Ping:</secondary>
+    - ' <success><ping>ms</success>'
+    - ''
+    - <secondary>Online:</secondary> <accent><online_players></accent>
+    - ''
+    - <muted>:3</muted>

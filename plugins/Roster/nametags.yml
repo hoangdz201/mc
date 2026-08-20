@@ -1,0 +1,6 @@
+# Roster Nametags Configuration
+config-version: 1
+
+# Whether custom overhead nametags are enabled.
+# When enabled, Roster will create Scoreboard Teams to sort players and display their group's nametag-prefix above their head.
+enabled: true

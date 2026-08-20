@@ -1,0 +1,42 @@
+# Roster Configuration File
+# Version of the config. Do not change this manually.
+config-version: 1
+
+settings:
+  # Main language used by this plugin.
+  language: en
+  
+  # Enables additional debug logs in console.
+  debug: false
+
+branding:
+  # Main plugin color used in prefix and headers.
+  primary: '&9'
+  
+  # Default message text color.
+  text: '&7'
+  
+  # Highlight color for commands, values, player names and important data.
+  highlight: '&f'
+  
+  # Success color used only when a message needs explicit success styling.
+  success: '&a'
+  
+  # Warning color used for non-critical problems.
+  warning: '&e'
+  
+  # Error color used for failures and permission errors.
+  error: '&c'
+  
+  # Standard plugin prefix.
+  prefix: '{primary}[{plugin}] {text}'
+
+integrations:
+  # Whether to hook into LuckPerms for resolving primary groups.
+  luckperms: true
+  
+  # Whether to parse PlaceholderAPI placeholders in display formats.
+  placeholderapi: true
+  
+  # MiniPlaceholders is not implemented in this MVP.
+  miniplaceholders: false
